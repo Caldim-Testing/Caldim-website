@@ -130,17 +130,25 @@ export default function ProductsPage() {
       );
     }
 
-    // Direct MP4 link / local file URL served via our backend API route
-    const apiUrl = `/api/videos/${selectedProduct.id}`;
+    // Direct MP4 link from public directory (e.g. "/Product Videos/CALTIMS.mp4")
+    // URL-encoded so spaces like "%20" are properly requested by the browser
+    const staticVideoPath = cleanUrl.startsWith("http")
+      ? cleanUrl
+      : encodeURI(cleanUrl.startsWith("/") ? cleanUrl : `/${cleanUrl}`);
+
     return (
       <video 
-        src={apiUrl}
+        key={selectedProduct.id}
+        src={staticVideoPath}
         controls
         autoPlay
         playsInline
         preload="auto"
         className="absolute inset-0 w-full h-full object-cover z-20"
-      />
+      >
+        <source src={staticVideoPath} type="video/mp4" />
+        Your browser does not support the video tag.
+      </video>
     );
   };
 
@@ -280,8 +288,7 @@ export default function ProductsPage() {
                           <>
                             {/* Hookup / Poster Image */}
                             <Image 
-                              src={imageError ? selectedProduct.unsplashUrl : `/images/${selectedProduct.id}-poster.jpg`}
-                              onError={() => setImageError(true)}
+                              src={selectedProduct.unsplashUrl}
                               alt={`${selectedProduct.name} Preview`}
                               fill
                               sizes="(max-width: 768px) 100vw, 800px"
