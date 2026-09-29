@@ -137,6 +137,8 @@ export default function ProductsPage() {
         src={apiUrl}
         controls
         autoPlay
+        playsInline
+        preload="auto"
         className="absolute inset-0 w-full h-full object-cover z-20"
       />
     );
