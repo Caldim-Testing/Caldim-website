@@ -1,9 +1,9 @@
 {
   "pageViews": {
-    "/": 17,
+    "/": 24,
     "/about": 8,
     "/services": 3,
-    "/products": 1,
+    "/products": 6,
     "/contact": 9,
     "/products/caltims": 2,
     "/industries": 3,
@@ -282,6 +282,66 @@
     },
     {
       "timestamp": "2026-09-02T11:47:13.352Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-04T11:57:24.480Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-04T11:57:25.423Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-04T11:57:51.384Z",
+      "action": "Page View",
+      "details": "/products"
+    },
+    {
+      "timestamp": "2026-12-04T12:02:19.194Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-04T12:02:20.277Z",
+      "action": "Page View",
+      "details": "/products"
+    },
+    {
+      "timestamp": "2026-12-04T12:03:05.395Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-04T12:03:20.890Z",
+      "action": "Page View",
+      "details": "/products"
+    },
+    {
+      "timestamp": "2026-12-04T12:03:25.917Z",
+      "action": "Page View",
+      "details": "/products"
+    },
+    {
+      "timestamp": "2026-12-04T12:03:41.324Z",
+      "action": "Page View",
+      "details": "/products"
+    },
+    {
+      "timestamp": "2026-12-04T12:03:51.791Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-04T12:08:49.432Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-04T12:16:19.092Z",
       "action": "Page View",
       "details": "/"
     }

@@ -39,7 +39,7 @@ export const SERVICES_DATA: ServiceCardData[] = [
     description:
       "We architect high-concurrency web platforms with strict type safety and sub-second load times to handle your mission-critical operations.",
     category: "Web Engineering",
-    imageSrc: "/images/our%20work/UI/Web%20&%20Digital%20Solutions.png",
+    imageSrc: "/images/our%20work/UI/Web%20%26%20Digital%20Solutions.png",
     imageAlt: "Enterprise Web Applications and High-Concurrency Client Portals",
     gradient:
       "linear-gradient(180deg, rgba(15, 23, 42, 0.95) 0%, rgba(30, 41, 59, 0.96) 50%, rgba(15, 23, 42, 0.98) 100%)",
@@ -55,7 +55,7 @@ export const SERVICES_DATA: ServiceCardData[] = [
     description:
       "Native and cross-platform apps designed for rugged field environments, featuring automatic offline synchronization and hardware integration.",
     category: "Field Operations",
-    imageSrc: "/images/our%20work/UI/Automation%20&%20Integration.png",
+    imageSrc: "/images/our%20work/UI/Automation%20%26%20Integration.png",
     imageAlt: "Industrial and Field Mobile Applications in Plant Environment",
     gradient:
       "linear-gradient(180deg, rgba(6, 78, 59, 0.95) 0%, rgba(4, 120, 87, 0.96) 50%, rgba(2, 44, 34, 0.98) 100%)",
@@ -71,7 +71,7 @@ export const SERVICES_DATA: ServiceCardData[] = [
     description:
       "We build custom AI and machine learning models to predict equipment failures, automate document extraction, and query internal SOPs.",
     category: "Intelligence Engine",
-    imageSrc: "/images/our%20work/UI/AI%20&%20Intelligent%20Solutions.png",
+    imageSrc: "/images/our%20work/UI/AI%20%26%20Intelligent%20Solutions.png",
     imageAlt: "AI and Machine Learning Solutions Analytics Dashboard",
     gradient:
       "linear-gradient(180deg, rgba(49, 46, 129, 0.95) 0%, rgba(67, 56, 202, 0.96) 50%, rgba(30, 27, 75, 0.98) 100%)",
@@ -103,7 +103,7 @@ export const SERVICES_DATA: ServiceCardData[] = [
     description:
       "We replace slow email chains and spreadsheet tracking with automated workflows that manage approvals, trigger alerts, and auto-generate reports.",
     category: "Process Efficiency",
-    imageSrc: "/images/our%20work/UI/AI%20Solutions%20&%20Automation.png",
+    imageSrc: "/images/our%20work/UI/AI%20Solutions%20%26%20Automation.png",
     imageAlt: "Workflow and Process Automation Solutions Interface",
     gradient:
       "linear-gradient(180deg, rgba(14, 116, 144, 0.95) 0%, rgba(8, 145, 178, 0.96) 50%, rgba(8, 51, 68, 0.98) 100%)",
@@ -223,7 +223,7 @@ const ServiceCard: React.FC<ServiceCardProps> = ({
           alt={service.imageAlt}
           fill
           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-          loading="eager"
+          loading="lazy"
           className="object-cover object-center select-none"
         />
 

@@ -49,7 +49,7 @@ const SERVICES: ServiceItemData[] = [
     title: "UI/UX Design & Prototyping",
     description:
       "Transforming ideas into intuitive digital experiences through wireframes, interactive prototypes and user-centered design.",
-    imageSrc: "/images/our%20work/UI/UX%20Design%20&%20Prototyping.png",
+    imageSrc: "/images/our%20work/UI/UX%20Design%20%26%20Prototyping.png",
     category: "Product Design",
     // Golden yellow and amber gradient
     gradient:
@@ -62,7 +62,7 @@ const SERVICES: ServiceItemData[] = [
     title: "Website Redesign & Optimization",
     description:
       "Modernizing existing websites with improved visual design, responsive layouts, optimized performance and better user experiences.",
-    imageSrc: "/images/our%20work/UI/Website%20Redesign%20&%20Optimization.png",
+    imageSrc: "/images/our%20work/UI/Website%20Redesign%20%26%20Optimization.png",
     category: "Site Optimization",
     // Purple and violet gradient
     gradient:
@@ -75,7 +75,7 @@ const SERVICES: ServiceItemData[] = [
     title: "AI Solutions & Automation",
     description:
       "Integrating intelligent AI solutions and automation to simplify workflows, improve productivity and transform business operations.",
-    imageSrc: "/images/our%20work/UI/AI%20Solutions%20&%20Automation.png",
+    imageSrc: "/images/our%20work/UI/AI%20Solutions%20%26%20Automation.png",
     category: "Applied AI",
     // Teal and turquoise gradient
     gradient:
@@ -88,7 +88,7 @@ const SERVICES: ServiceItemData[] = [
     title: "SEO & Digital Growth",
     description:
       "Improving online visibility through search optimization, analytics and data-driven digital growth strategies.",
-    imageSrc: "/images/our%20work/UI/SEO%20&%20Digital%20Growth.png",
+    imageSrc: "/images/our%20work/UI/SEO%20%26%20Digital%20Growth.png",
     category: "Digital Growth",
     // Lavender and indigo gradient
     gradient:

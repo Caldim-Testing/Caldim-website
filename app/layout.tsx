@@ -1,9 +1,4 @@
 import type { Metadata, Viewport } from "next";
-import {
-  IBM_Plex_Mono,
-  Plus_Jakarta_Sans,
-  Inter,
-} from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
 
@@ -12,27 +7,6 @@ export const viewport: Viewport = {
   initialScale: 1,
   maximumScale: 5,
 };
-
-const plusJakartaSans = Plus_Jakarta_Sans({
-  subsets: ["latin"],
-  variable: "--font-plus-jakarta",
-  display: "swap",
-  weight: ["500", "600", "700", "800"],
-});
-
-const inter = Inter({
-  subsets: ["latin"],
-  variable: "--font-inter",
-  display: "swap",
-  weight: ["400", "500", "600", "700"],
-});
-
-const ibmPlexMono = IBM_Plex_Mono({
-  subsets: ["latin"],
-  variable: "--font-plex-mono",
-  display: "swap",
-  weight: ["400", "500"],
-});
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://caldimproducts.com"),
@@ -86,7 +60,6 @@ export const metadata: Metadata = {
 
 import { AnalyticsTracker } from "@/components/shared/AnalyticsTracker";
 import { MotionProvider } from "@/components/animations/Animations";
-import { CaldimCursor } from "@/components/shared/CaldimCursor";
 import { Navbar } from "@/components/layout/Navbar";
 import { PageTransition } from "@/components/animations/PageTransition";
 import { FloatingConnectWidget } from "@/components/shared/FloatingConnectWidget";
@@ -102,7 +75,6 @@ export default function RootLayout({
       lang="en"
       suppressHydrationWarning
       data-scroll-behavior="smooth"
-      className={`${plusJakartaSans.variable} ${inter.variable} ${ibmPlexMono.variable}`}
     >
       <head>
         <script
@@ -156,7 +128,6 @@ export default function RootLayout({
         <AnalyticsTracker />
         <SplashScreen />
         <MotionProvider>
-          <CaldimCursor />
           <Navbar />
           <PageTransition>
             {children}

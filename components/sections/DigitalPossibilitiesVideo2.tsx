@@ -273,8 +273,7 @@ export const DigitalPossibilitiesVideo2: React.FC<DigitalPossibilitiesVideo2Prop
                 <video
                   ref={videoRef}
                   src="/videos/caldim-showreel.mp4"
-                  poster="/videos/caldim-showreel-poster.jpg"
-                  preload="metadata"
+                  preload="none"
                   muted={isMuted}
                   playsInline
                   loop

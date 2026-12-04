@@ -135,7 +135,7 @@ const PortfolioCard: React.FC<PortfolioCardProps> = ({
         alt={project.title}
         fill
         sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-        loading="eager"
+        loading="lazy"
         className="object-cover object-center select-none"
       />
 
