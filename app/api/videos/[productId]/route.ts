@@ -43,7 +43,7 @@ export async function GET(
 
   // Base directories to inspect
   const baseDirs = [
-    path.join(process.cwd(), "public"),
+    path.join(/*turbopackIgnore: true*/ process.cwd(), "public"),
     "/var/www/Expo-Page/public",
   ];
 
@@ -51,12 +51,12 @@ export async function GET(
 
   // 1. Direct match check
   for (const base of baseDirs) {
-    const directPath = path.join(base, cleanRelative);
+    const directPath = path.join(/*turbopackIgnore: true*/ base, cleanRelative);
     if (fs.existsSync(directPath)) {
       resolvedPath = directPath;
       break;
     }
-    const decodedPath = path.join(base, decodeURIComponent(cleanRelative));
+    const decodedPath = path.join(/*turbopackIgnore: true*/ base, decodeURIComponent(cleanRelative));
     if (fs.existsSync(decodedPath)) {
       resolvedPath = decodedPath;
       break;
@@ -69,7 +69,7 @@ export async function GET(
     const subFolder = path.dirname(cleanRelative); // e.g. "Product Videos"
 
     for (const base of baseDirs) {
-      const folderPath = path.join(base, subFolder);
+      const folderPath = path.join(/*turbopackIgnore: true*/ base, subFolder);
       if (fs.existsSync(folderPath)) {
         try {
           const files = fs.readdirSync(folderPath);

@@ -47,7 +47,7 @@ export const INDUSTRY_SCENES: IndustryScene[] = [
     title: "Engineering & Infrastructure",
     subtitle: "Heavy Industrial BIM, Fabrication & Raw Material Tracking",
     domainName: "Heavy Engineering & Mega-Project Sites",
-    imageSrc: "/images/our work/UI/Engineering & Infrastructure.png",
+    imageSrc: "/images/our%20work/UI/Engineering%20%26%20Infrastructure.png",
     icon: Building2,
     description:
       "Bridging structural engineering, heavy fabrication sites, and supply chains through centralized 3D BIM data integration, automated material procurement tracking, and instant digital compliance sign-offs.",
@@ -69,7 +69,7 @@ export const INDUSTRY_SCENES: IndustryScene[] = [
     title: "Logistics & Warehousing",
     subtitle: "Autonomous Distribution Hubs & Fleet Telematics",
     domainName: "International Distribution Hubs & High-Speed Dock Bays",
-    imageSrc: "/images/our work/UI/Logistics & Warehousing.png",
+    imageSrc: "/images/our%20work/UI/Logistics%20%26%20Warehousing.png",
     icon: Package,
     description:
       "Modernizing international fulfillment centers and long-haul shipping corridors with high-precision 3D spatial bin allocation, real-time IoT fleet GPS geofencing, and sub-second barcode intake.",
@@ -113,7 +113,7 @@ export const INDUSTRY_SCENES: IndustryScene[] = [
     title: "Retail & E-commerce",
     subtitle: "Omnichannel SKU Synchronization & Neural Stock Forecasting",
     domainName: "High-Volume SKU Catalogs & Multichannel Fulfillment Centers",
-    imageSrc: "/images/our work/UI/Retail & E-commerce.png",
+    imageSrc: "/images/our%20work/UI/Retail%20%26%20E-commerce.png",
     icon: ShoppingBag,
     description:
       "Harmonizing online e-commerce storefronts with physical fulfillment warehouses through real-time multichannel inventory synchronization, AI-powered sales velocity forecasting, and rapid pick-and-pack routing.",

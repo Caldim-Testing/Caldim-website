@@ -48,7 +48,6 @@ export const ProductsHero: React.FC = () => {
             alt="CALDIM Enterprise Software Products"
             fill
             priority
-            unoptimized
             sizes="100vw"
             className="object-cover object-[center_48%] scale-110 sm:scale-115 lg:scale-120"
             style={{ opacity: 0.78 }}

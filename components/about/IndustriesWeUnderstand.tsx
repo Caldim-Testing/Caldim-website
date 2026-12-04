@@ -22,7 +22,7 @@ export const INDUSTRIES_SERVED: IndustryServedItem[] = [
     role: "Production Scheduling & Machine Telemetry",
     description:
       "Ensuring zero-loss scrap tracking, assembly-line synchronization, and predictive maintenance schedules across active shop floors.",
-    imageSrc: "/images/our work/UI/Engineering & Infrastructure.png",
+    imageSrc: "/images/our%20work/UI/Engineering%20%26%20Infrastructure.png",
   },
   {
     tag: "IND-02",
@@ -38,7 +38,7 @@ export const INDUSTRIES_SERVED: IndustryServedItem[] = [
     role: "Supply Chain & Multi-Vendor RFQs",
     description:
       "Automating RFQ bid comparison, purchase order execution, spatial bin coordinate allocation, and real-time fleet asset tracking.",
-    imageSrc: "/images/our work/UI/Logistics & Warehousing.png",
+    imageSrc: "/images/our%20work/UI/Logistics%20%26%20Warehousing.png",
   },
   {
     tag: "IND-04",
@@ -46,7 +46,7 @@ export const INDUSTRIES_SERVED: IndustryServedItem[] = [
     role: "Modular Multi-Store Management",
     description:
       "Delivering concurrency-safe checkout, multi-warehouse inventory allocation, and GST-compliant automated invoicing.",
-    imageSrc: "/images/our work/UI/Retail & E-commerce.png",
+    imageSrc: "/images/our%20work/UI/Retail%20%26%20E-commerce.png",
   },
   {
     tag: "IND-05",

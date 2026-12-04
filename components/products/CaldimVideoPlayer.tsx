@@ -552,7 +552,7 @@ export const CaldimVideoPlayer: React.FC<CaldimVideoPlayerProps> = ({
           muted={isMuted}
           playsInline
           loop
-          preload={isNearby ? "auto" : "metadata"}
+          preload={isNearby ? "metadata" : "none"}
           onLoadedMetadata={(e) => {
             const vid = e.currentTarget;
             if (Number.isFinite(vid.duration)) setDuration(vid.duration);
@@ -593,14 +593,15 @@ export const CaldimVideoPlayer: React.FC<CaldimVideoPlayerProps> = ({
             isVideoReady ? "opacity-100" : "opacity-0"
           }`}
         >
-          {sources.map((src) => (
-            <source
-              key={src}
-              src={src}
-              type="video/mp4"
-              onError={handleSourceError}
-            />
-          ))}
+          {isNearby &&
+            sources.map((src) => (
+              <source
+                key={src}
+                src={src}
+                type="video/mp4"
+                onError={handleSourceError}
+              />
+            ))}
         </video>
       )}
 

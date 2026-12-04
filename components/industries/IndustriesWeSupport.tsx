@@ -33,7 +33,7 @@ export const INDUSTRIES_DATA: IndustryItem[] = [
     number: "01",
     title: "Manufacturing & Industrial",
     subtitle: "Shop-Floor Operations, Equipment Tracking & Workflow Systems",
-    imageSrc: "/images/our%20work/UI/Automation%20&%20Integration.png",
+    imageSrc: "/images/our%20work/UI/Automation%20%26%20Integration.png",
     imageAlt: "Industrial operations engineer inspecting live equipment telemetry on a tablet",
     description:
       "Connecting production floor processes, equipment telemetry, and enterprise planning systems through custom software applications and automated reporting.",
@@ -75,7 +75,7 @@ export const INDUSTRIES_DATA: IndustryItem[] = [
     number: "03",
     title: "Logistics & Warehousing",
     subtitle: "Warehouse Execution, Inventory Coordination & Fleet Gateways",
-    imageSrc: "/images/our%20work/UI/Logistics%20&%20Warehousing.png",
+    imageSrc: "/images/our%20work/UI/Logistics%20%26%20Warehousing.png",
     imageAlt: "Automated warehouse and logistics fulfillment corridor",
     description:
       "Connecting warehouse execution software, barcode scanning workflows, and field fleet coordination to streamline inventory intake, storage allocation, and dispatch operations.",
@@ -91,7 +91,7 @@ export const INDUSTRIES_DATA: IndustryItem[] = [
     number: "04",
     title: "Retail & E-commerce",
     subtitle: "Omnichannel Catalogs, Storefront Portals & Order Fulfillment",
-    imageSrc: "/images/our%20work/UI/Retail%20&%20E-commerce.png",
+    imageSrc: "/images/our%20work/UI/Retail%20%26%20E-commerce.png",
     imageAlt: "Modern omnichannel retail store integrated with digital inventory displays",
     description:
       "Supporting digital storefronts and physical fulfillment centers with unified product catalog management, automated order processing, and synchronized inventory tracking.",
@@ -123,7 +123,7 @@ export const INDUSTRIES_DATA: IndustryItem[] = [
     number: "06",
     title: "Construction & Infrastructure",
     subtitle: "Material Estimation, Project Scheduling & Site Operations",
-    imageSrc: "/images/our%20work/UI/Engineering%20&%20Infrastructure.png",
+    imageSrc: "/images/our%20work/UI/Engineering%20%26%20Infrastructure.png",
     imageAlt: "Engineer reviewing structural CAD and project planning models on dual displays",
     description:
       "Bridging engineering schedules, material estimation workflows, and job-site coordination with centralized project tracking, procurement control, and digital documentation.",

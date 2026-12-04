@@ -26,83 +26,50 @@ export const FloatingConnectWidget: React.FC = () => {
   const [rightClosed, setRightClosed] = useState(false);
   const [isFooterVisible, setIsFooterVisible] = useState(false);
 
-  // Observe #site-footer entering/leaving viewport across route transitions & resizes
+  // Observe #site-footer entering/leaving viewport across route transitions without global DOM mutation overhead
   useEffect(() => {
     if (pathname?.startsWith("/admin")) {
       return;
     }
 
     let io: IntersectionObserver | null = null;
-    let observedEl: Element | null = null;
+    let retryTimer: number | null = null;
+    let cancelled = false;
 
-    const evaluateRectVisibility = (el: Element | null) => {
-      if (!el || !el.isConnected) {
-        setIsFooterVisible(false);
-        return;
-      }
-      const rect = el.getBoundingClientRect();
-      // Visible when footer enters lower viewport band and still has area on screen
-      const visible =
-        rect.height > 0 &&
-        rect.top <= window.innerHeight - 16 &&
-        rect.bottom >= 0;
-      setIsFooterVisible(visible);
-    };
-
-    const syncObserver = () => {
+    const bindObserver = (attemptsLeft = 10) => {
+      if (cancelled) return;
       const footerEl = document.getElementById("site-footer");
       if (!footerEl) {
-        if (observedEl) {
-          io?.disconnect();
-          observedEl = null;
-        }
         setIsFooterVisible(false);
+        if (attemptsLeft > 0) {
+          retryTimer = window.setTimeout(() => bindObserver(attemptsLeft - 1), 150);
+        }
         return;
       }
 
-      if (observedEl !== footerEl || !observedEl.isConnected) {
-        io?.disconnect();
-        observedEl = footerEl;
-
-        io = new IntersectionObserver(
-          (entries) => {
-            const entry = entries[0];
-            if (!entry) return;
+      io = new IntersectionObserver(
+        (entries) => {
+          const entry = entries[0];
+          if (entry) {
             setIsFooterVisible(entry.isIntersecting);
-          },
-          {
-            root: null,
-            rootMargin: "0px 0px -16px 0px",
-            threshold: 0,
           }
-        );
+        },
+        {
+          root: null,
+          rootMargin: "0px 0px -16px 0px",
+          threshold: 0,
+        }
+      );
 
-        io.observe(footerEl);
-        evaluateRectVisibility(footerEl);
-      }
+      io.observe(footerEl);
     };
 
-    syncObserver();
-
-    // Keep watching body children so delayed/transitioned Footer swaps always rebind IO
-    const mo = new MutationObserver(() => {
-      syncObserver();
-    });
-    mo.observe(document.body, { childList: true, subtree: true });
-
-    // Sync immediately on resize or scroll settle as an extra safeguard
-    const handleSync = () => {
-      syncObserver();
-      evaluateRectVisibility(observedEl);
-    };
-    window.addEventListener("resize", handleSync, { passive: true });
-    window.addEventListener("scroll", handleSync, { passive: true });
+    bindObserver();
 
     return () => {
+      cancelled = true;
+      if (retryTimer !== null) window.clearTimeout(retryTimer);
       io?.disconnect();
-      mo.disconnect();
-      window.removeEventListener("resize", handleSync);
-      window.removeEventListener("scroll", handleSync);
     };
   }, [pathname]);
 

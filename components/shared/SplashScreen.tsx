@@ -60,9 +60,7 @@ export const SplashScreen: React.FC = () => {
     setPhase("active");
 
     let cancelled = false;
-    let loadCompleted = document.readyState === "complete";
-    const minDurationMs = prefersReduced ? 480 : 1380;
-    let minTimerDone = false;
+    const minDurationMs = prefersReduced ? 180 : 380;
 
     const timers: number[] = [];
 
@@ -79,7 +77,7 @@ export const SplashScreen: React.FC = () => {
       document.documentElement.removeAttribute("data-caldim-splash");
       setPhase("exiting");
 
-      const exitMs = prefersReduced ? 160 : 440;
+      const exitMs = prefersReduced ? 120 : 220;
       const unmountTimer = window.setTimeout(() => {
         if (!cancelled) {
           setPhase("done");
@@ -88,39 +86,12 @@ export const SplashScreen: React.FC = () => {
       timers.push(unmountTimer);
     };
 
-    const tryFinish = () => {
-      if (minTimerDone && loadCompleted) {
-        markSeenAndExit();
-      }
-    };
-
-    const handleLoad = () => {
-      loadCompleted = true;
-      tryFinish();
-    };
-
-    if (!loadCompleted) {
-      window.addEventListener("load", handleLoad, { once: true });
-    }
-
-    // Minimum visual introduction window (~1.38s + ~0.44s smooth exit = ~1.8s)
-    const minTimer = window.setTimeout(() => {
-      minTimerDone = true;
-      tryFinish();
-    }, minDurationMs);
+    // Fast, non-blocking intro window (~0.38s + ~0.22s exit) so first interaction is never stalled by media downloads
+    const minTimer = window.setTimeout(markSeenAndExit, minDurationMs);
     timers.push(minTimer);
-
-    // Hard safety ceiling so external assets never trap visitors
-    const safetyTimer = window.setTimeout(() => {
-      loadCompleted = true;
-      minTimerDone = true;
-      tryFinish();
-    }, 4500);
-    timers.push(safetyTimer);
 
     return () => {
       cancelled = true;
-      window.removeEventListener("load", handleLoad);
       timers.forEach((id) => window.clearTimeout(id));
     };
   }, []);
