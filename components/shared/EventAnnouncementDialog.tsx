@@ -6,13 +6,18 @@ import Link from "next/link";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import {
   ArrowRight,
-  ArrowUpRight,
   Calendar,
+  ChevronRight,
+  Handshake,
+  Landmark,
+  Layers,
   MapPin,
   Maximize2,
   Minus,
   Plus,
   RotateCcw,
+  SquareArrowOutUpRight,
+  Star,
   X,
 } from "lucide-react";
 import "./EventAnnouncementDialog.css";
@@ -398,7 +403,53 @@ export const EventAnnouncementDialog: React.FC = () => {
               }
               className="caldim-event-dialog"
             >
-              {/* Top-right dialog close button */}
+              {/* ── SWISS ARCHITECTURAL GEOMETRIC BACKGROUND LAYERS ── */}
+              <div className="caldim-event-arch-bg" aria-hidden="true">
+                <svg
+                  viewBox="0 0 1160 700"
+                  preserveAspectRatio="none"
+                  className="w-full h-full"
+                >
+                  <defs>
+                    <linearGradient id="caldim-swiss-sky-a" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stopColor="#DCEAFF" stopOpacity="0.85" />
+                      <stop offset="100%" stopColor="#EDF4FF" stopOpacity="0.3" />
+                    </linearGradient>
+                    <linearGradient id="caldim-swiss-sky-b" x1="0%" y1="100%" x2="100%" y2="0%">
+                      <stop offset="0%" stopColor="#EDF4FF" stopOpacity="0.9" />
+                      <stop offset="100%" stopColor="#DCEAFF" stopOpacity="0.55" />
+                    </linearGradient>
+                    <pattern id="caldim-tech-dots" width="12" height="12" patternUnits="userSpaceOnUse">
+                      <circle cx="2" cy="2" r="1.15" fill="#27313A" fillOpacity="0.11" />
+                    </pattern>
+                    <clipPath id="caldim-globe-clip">
+                      <circle cx="430" cy="185" r="138" />
+                    </clipPath>
+                  </defs>
+
+                  {/* Top-left Midnight Slate diagonal geometric corner facet */}
+                  <polygon points="0,0 94,0 0,72" fill="#27313A" />
+
+                  {/* Layered diagonal architectural planes across left panel */}
+                  <polygon points="0,72 94,0 290,0 0,255" fill="url(#caldim-swiss-sky-a)" opacity="0.65" />
+                  <polygon points="0,410 475,0 530,0 530,190 120,585 0,585" fill="url(#caldim-swiss-sky-b)" opacity="0.7" />
+                  <polygon points="180,660 530,315 530,660" fill="#DCEAFF" opacity="0.45" />
+
+                  {/* Subtle dotted technical globe pattern in upper-right of left panel */}
+                  <g clipPath="url(#caldim-globe-clip)">
+                    <rect x="285" y="40" width="290" height="290" fill="url(#caldim-tech-dots)" />
+                    <circle cx="430" cy="185" r="136" fill="none" stroke="#2563EB" strokeOpacity="0.1" strokeWidth="1" />
+                    <ellipse cx="430" cy="185" rx="76" ry="136" fill="none" stroke="#2563EB" strokeOpacity="0.08" strokeWidth="1" />
+                    <line x1="292" y1="185" x2="568" y2="185" stroke="#2563EB" strokeOpacity="0.08" strokeWidth="1" />
+                  </g>
+
+                  {/* Right panel subtle diagonal light-blue architectural facets */}
+                  <polygon points="940,0 1160,0 1160,210" fill="#DCEAFF" opacity="0.5" />
+                  <polygon points="520,660 1160,360 1160,660" fill="#EDF4FF" opacity="0.55" />
+                </svg>
+              </div>
+
+              {/* Floating circular close button */}
               <button
                 ref={closeButtonRef}
                 id="caldim-event-dialog-close"
@@ -410,15 +461,15 @@ export const EventAnnouncementDialog: React.FC = () => {
                 <X size={16} strokeWidth={1.85} aria-hidden="true" />
               </button>
 
-              {/* ── MAIN SPLIT-SCREEN EXHIBITION BODY ── */}
+              {/* ── MAIN ASYMMETRIC SPLIT-SCREEN EXHIBITION BODY ── */}
               <div className="caldim-event-split-body">
-                {/* ── LEFT SECTION: CLASSIC ENTERPRISE INVITATION (~41%) ── */}
+                {/* ── LEFT PANEL: SWISS EDITORIAL INVITATION (~44%) ── */}
                 <div className="caldim-event-left">
                   <div>
-                    {/* 1. Refined CALDIM Brand & Event Invitation Identifier */}
+                    {/* 1. Header: Existing CALDIM Identity + Event Invitation Badge */}
                     <motion.div
                       {...reveal(0.06, 4)}
-                      className="flex flex-wrap items-center justify-between gap-2.5 mb-5 pr-10 md:pr-0"
+                      className="flex flex-wrap items-center justify-between gap-2.5 mb-5 pr-11 md:pr-0"
                     >
                       <div className="flex items-center gap-2.5">
                         <div className="w-8 h-8 rounded-lg bg-[#17191C] border border-[#27313A] flex items-center justify-center shrink-0 shadow-2xs">
@@ -436,14 +487,14 @@ export const EventAnnouncementDialog: React.FC = () => {
                         </span>
                       </div>
 
-                      <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#EDF4FF] border border-[#DCEAFF] font-mono text-[10px] font-semibold tracking-[0.14em] uppercase text-[#2563EB] leading-none">
+                      <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/95 border border-[#DCEAFF] shadow-2xs font-mono text-[10px] font-semibold tracking-[0.14em] uppercase text-[#27313A] leading-none">
                         <span className="w-1.5 h-1.5 rounded-full bg-[#2563EB]" aria-hidden="true" />
                         <span>{PSG_EXPO_EVENT_CONFIG.eyebrow}</span>
                       </span>
                     </motion.div>
 
-                    {/* 2. Authoritative Editorial Invitation Headline */}
-                    <div className="mb-3.5 pr-4 md:pr-0">
+                    {/* 2. Large Headline with Exact Reference Emphasis on "better" */}
+                    <div className="mb-3.5 pr-2 md:pr-0">
                       <div className="overflow-hidden pb-1 -mb-1">
                         <motion.h2
                           id="caldim-event-dialog-title"
@@ -452,70 +503,68 @@ export const EventAnnouncementDialog: React.FC = () => {
                         >
                           {PSG_EXPO_EVENT_CONFIG.headlineLine1}
                           <br />
-                          <span className="text-[#27313A]">{PSG_EXPO_EVENT_CONFIG.headlineLine2}</span>
+                          <span className="text-[#17191C]">
+                            a <span className="text-[#2563EB]">better</span> future.
+                          </span>
                         </motion.h2>
                       </div>
                       <motion.div
                         {...reveal(0.18, 4)}
-                        className="w-10 h-[2.5px] rounded-full bg-[#2563EB] mt-3"
+                        className="w-10 h-[3px] rounded-full bg-[#2563EB] mt-3"
                         aria-hidden="true"
                       />
                     </div>
 
-                    {/* 3. Supporting Heading + Clean Invitation Description */}
-                    <motion.div {...reveal(0.22, 8)} className="space-y-1.5 mb-4">
+                    {/* 3. Event Introduction & Description */}
+                    <motion.div {...reveal(0.22, 8)} className="space-y-1.5 mb-5">
                       <h3 className="font-display text-[14.5px] lg:text-[15.5px] font-bold text-[#27313A] tracking-tight leading-snug">
                         {PSG_EXPO_EVENT_CONFIG.supportingHeading}
                       </h3>
                       <p
                         id="caldim-event-dialog-desc"
-                        className="font-sans text-[13px] sm:text-[13.5px] text-[#56616D] leading-[1.62] max-w-[42ch] font-normal"
+                        className="font-sans text-[13px] sm:text-[13.5px] text-[#56616D] leading-[1.58] max-w-[42ch] font-normal"
                       >
                         {PSG_EXPO_EVENT_CONFIG.description}
                       </p>
                     </motion.div>
 
-                    {/* 4. Elegant Event Date & Venue Rows */}
-                    <div
+                    {/* 4. Floating Horizontal Event Details Card (Dates | Venue) */}
+                    <motion.div
+                      {...reveal(0.28, 6)}
                       aria-label="Event dates and venue"
-                      className="rounded-xl border border-[#D9E2EE] bg-[#F8FAFC]/70 divide-y divide-[#D9E2EE]/80"
+                      className="caldim-event-info-card grid grid-cols-1 sm:grid-cols-2 divide-y sm:divide-y-0 sm:divide-x divide-[#D9E2EE]"
                     >
-                      <motion.div
-                        {...reveal(0.28, 6)}
-                        className="px-3 py-2.5 flex items-center gap-3"
-                      >
-                        <span className="w-7 h-7 rounded-lg bg-[#EDF4FF] border border-[#DCEAFF] text-[#2563EB] flex items-center justify-center shrink-0">
+                      <div className="px-3.5 py-3 flex items-center gap-2.5 min-w-0">
+                        <span className="w-8 h-8 rounded-lg bg-[#EDF4FF] border border-[#DCEAFF] text-[#2563EB] flex items-center justify-center shrink-0">
                           <Calendar size={14} strokeWidth={1.85} aria-hidden="true" />
                         </span>
                         <div className="min-w-0">
-                          <span className="block font-mono text-[9.5px] font-semibold uppercase tracking-[0.14em] text-[#56616D] leading-none">
+                          <span className="block font-mono text-[9.5px] font-bold uppercase tracking-[0.12em] text-[#56616D] leading-none">
                             Event Dates
                           </span>
-                          <span className="block font-sans text-[12.5px] sm:text-[13px] font-semibold text-[#27313A] leading-snug mt-0.5">
+                          <span className="block font-sans text-[12px] font-semibold text-[#17191C] leading-snug mt-1">
                             {PSG_EXPO_EVENT_CONFIG.date}
                           </span>
                         </div>
-                      </motion.div>
-                      <motion.div
-                        {...reveal(0.34, 6)}
-                        className="px-3 py-2.5 flex items-center gap-3"
-                      >
-                        <span className="w-7 h-7 rounded-lg bg-[#EDF4FF] border border-[#DCEAFF] text-[#2563EB] flex items-center justify-center shrink-0">
+                      </div>
+
+                      <div className="px-3.5 py-3 flex items-center gap-2.5 min-w-0">
+                        <span className="w-8 h-8 rounded-lg bg-[#EDF4FF] border border-[#DCEAFF] text-[#2563EB] flex items-center justify-center shrink-0">
                           <MapPin size={14} strokeWidth={1.85} aria-hidden="true" />
                         </span>
                         <div className="min-w-0">
-                          <span className="block font-mono text-[9.5px] font-semibold uppercase tracking-[0.14em] text-[#56616D] leading-none">
+                          <span className="block font-mono text-[9.5px] font-bold uppercase tracking-[0.12em] text-[#56616D] leading-none">
                             Venue
                           </span>
-                          <span className="block font-sans text-[12.5px] sm:text-[13px] font-semibold text-[#27313A] leading-snug mt-0.5">
+                          <span className="block font-sans text-[12px] font-semibold text-[#17191C] leading-snug mt-1">
                             {PSG_EXPO_EVENT_CONFIG.venue}
                           </span>
                         </div>
-                      </motion.div>
-                    </div>
+                      </div>
+                    </motion.div>
                   </div>
 
-                  {/* 6. Visually Distinctive CALDIM Booth & Size Focal Card (Compact) */}
+                  {/* 5. Distinctive Dark Architectural Exhibition Stall Banner (B45 & 5 × 3) */}
                   <motion.div
                     initial={shouldReduceMotion ? { opacity: 0 } : { opacity: 0, y: 8, scale: 0.985 }}
                     animate={
@@ -525,76 +574,106 @@ export const EventAnnouncementDialog: React.FC = () => {
                             opacity: 1,
                             y: 0,
                             scale: 1,
-                            transition: { duration: 0.45, delay: 0.46, ease: REFINED_EASE },
+                            transition: { duration: 0.45, delay: 0.4, ease: REFINED_EASE },
                           }
                     }
-                    className="rounded-xl bg-[#EDF4FF] border border-[#DCEAFF] border-t-[3px] border-t-[#2563EB] overflow-hidden shadow-2xs"
+                    className="caldim-event-stall-banner"
                   >
-                    <div className="px-4 py-1.5 border-b border-[#DCEAFF] bg-white/65 flex items-center justify-between">
-                      <span className="inline-flex items-center gap-1.5 font-mono text-[9.5px] font-bold uppercase tracking-[0.15em] text-[#2563EB]">
-                        <span className="w-1.5 h-1.5 rounded-full bg-[#2563EB]" aria-hidden="true" />
-                        <span>Exhibition Stall Location</span>
-                      </span>
-                      <span className="font-mono text-[9.5px] font-semibold uppercase tracking-[0.12em] text-[#56616D]">
-                        Highlighted in Blue
-                      </span>
+                    {/* Right diagonal architectural engineering imagery accent */}
+                    <div className="caldim-event-stall-photo-wrap" aria-hidden="true">
+                      <Image
+                        src="/images/our%20work/UI/Engineering%20%26%20Infrastructure.png"
+                        alt=""
+                        fill
+                        sizes="(max-width: 768px) 50vw, 240px"
+                        className="object-cover object-center opacity-50 grayscale contrast-115"
+                      />
+                      <div
+                        className="absolute inset-0"
+                        style={{
+                          background:
+                            "linear-gradient(110deg, rgba(23, 25, 28, 0.92) 0%, rgba(39, 49, 58, 0.52) 48%, rgba(37, 99, 235, 0.25) 100%)",
+                        }}
+                      />
                     </div>
-                    <div className="px-4 py-3 grid grid-cols-2 divide-x divide-[#D9E2EE]">
-                      <div className="pr-3">
-                        <div className="font-mono text-[10px] font-semibold uppercase tracking-[0.15em] text-[#56616D]">
-                          CALDIM Booth
-                        </div>
-                        <div className="mt-1 inline-flex items-center px-2.5 py-0.5 rounded-lg bg-white border border-[#DCEAFF] shadow-2xs">
-                          <span className="font-display text-2xl lg:text-[26px] font-extrabold text-[#17191C] tracking-tight leading-none tabular-nums">
+
+                    <div className="relative z-10 px-4 py-4 sm:px-5 sm:py-4 max-w-[78%]">
+                      <div className="font-mono text-[9.5px] font-bold uppercase tracking-[0.15em] text-[#DCEAFF] mb-2">
+                        Exhibition Stall Location
+                      </div>
+
+                      <div className="flex items-center gap-4">
+                        <div>
+                          <span className="sr-only">CALDIM Booth</span>
+                          <span className="block font-display text-3xl sm:text-[34px] font-extrabold text-white tracking-tight leading-none tabular-nums">
                             {PSG_EXPO_EVENT_CONFIG.boothNumber}
                           </span>
                         </div>
-                      </div>
-                      <div className="pl-4 flex flex-col justify-center">
-                        <div className="font-mono text-[10px] font-semibold uppercase tracking-[0.15em] text-[#56616D]">
-                          Booth Size
-                        </div>
-                        <div className="font-display text-2xl lg:text-[26px] font-bold text-[#27313A] tracking-tight leading-none mt-1.5">
-                          {PSG_EXPO_EVENT_CONFIG.boothSize}
+
+                        <div className="h-9 w-px bg-white/25 shrink-0" aria-hidden="true" />
+
+                        <div>
+                          <span className="block font-mono text-[9px] font-semibold uppercase tracking-[0.14em] text-[#DCEAFF]/85 leading-none">
+                            Booth Size
+                          </span>
+                          <span className="block font-display text-xl sm:text-[23px] font-bold text-[#FFFFFF] tracking-tight leading-none mt-1.5 tabular-nums">
+                            {PSG_EXPO_EVENT_CONFIG.boothSize}
+                          </span>
                         </div>
                       </div>
                     </div>
                   </motion.div>
                 </div>
 
-                {/* ── RIGHT SECTION: EXHIBITION FLOOR-PLAN FOCUS (~59%) ── */}
+                {/* ── RIGHT PANEL: EXHIBITION FLOOR-PLAN FOCUS (~56%) ── */}
                 <div className="caldim-event-right">
-                  {/* Map Header & Refined Explore Action */}
+                  {/* Bottom-right subtle Midnight Slate geometric corner accent */}
+                  <div
+                    aria-hidden="true"
+                    className="hidden md:block absolute bottom-0 right-0 w-10 h-10 pointer-events-none"
+                    style={{
+                      background: "#27313A",
+                      clipPath: "polygon(100% 0, 100% 100%, 0 100%)",
+                    }}
+                  />
+
+                  {/* Floor-Plan Header & Explore Action */}
                   <motion.div
                     {...reveal(0.18, 6)}
-                    className="caldim-event-map-header flex flex-wrap items-center justify-between gap-2.5 md:pr-12"
+                    className="caldim-event-map-header flex flex-wrap items-center justify-between gap-2.5 md:pr-11"
                   >
-                    <div>
-                      <div className="font-mono text-[10.5px] font-bold uppercase tracking-[0.16em] text-[#2563EB]">
-                        {PSG_EXPO_EVENT_CONFIG.mapSectionTitle}
-                      </div>
-                      <div className="font-sans text-[12.5px] sm:text-[13px] text-[#27313A] font-semibold mt-0.5">
-                        Booth {PSG_EXPO_EVENT_CONFIG.boothNumber} · Size{" "}
-                        {PSG_EXPO_EVENT_CONFIG.boothSize}
+                    <div className="flex items-center gap-2.5">
+                      <span className="w-8 h-8 rounded-lg bg-[#EDF4FF] border border-[#DCEAFF] text-[#27313A] flex items-center justify-center shrink-0">
+                        <Layers size={16} strokeWidth={1.9} aria-hidden="true" />
+                      </span>
+                      <div>
+                        <div className="font-display text-xs sm:text-[13px] font-extrabold uppercase tracking-[0.06em] text-[#17191C] leading-tight">
+                          {PSG_EXPO_EVENT_CONFIG.mapSectionTitle}
+                        </div>
+                        <div className="font-sans text-[12px] text-[#56616D] font-medium mt-0.5">
+                          Booth {PSG_EXPO_EVENT_CONFIG.boothNumber} · Size{" "}
+                          {PSG_EXPO_EVENT_CONFIG.boothSize}
+                        </div>
                       </div>
                     </div>
+
                     <button
                       type="button"
                       onClick={openMapViewer}
                       className="caldim-event-explore-btn"
                     >
-                      <Maximize2 size={11.5} strokeWidth={2} aria-hidden="true" />
+                      <SquareArrowOutUpRight size={13} strokeWidth={2} className="text-[#2563EB]" aria-hidden="true" />
                       <span>{PSG_EXPO_EVENT_CONFIG.exploreLabel}</span>
-                      <ArrowUpRight
-                        size={12.5}
+                      <ArrowRight
+                        size={13}
                         strokeWidth={2}
-                        className="caldim-event-explore-arrow"
+                        className="caldim-event-explore-arrow text-[#27313A]"
                         aria-hidden="true"
                       />
                     </button>
                   </motion.div>
 
-                  {/* Clipped / Masked Floor-Plan Entrance Reveal */}
+                  {/* Large White Framed Floor-Plan Container (Exact Original Asset & CALDIM | B45 Marker Preserved) */}
                   <motion.div
                     initial={
                       shouldReduceMotion
@@ -602,7 +681,7 @@ export const EventAnnouncementDialog: React.FC = () => {
                         : {
                             opacity: 0,
                             scale: 0.985,
-                            clipPath: "inset(3% 0% 3% 0% round 14px)",
+                            clipPath: "inset(3% 0% 3% 0% round 16px)",
                           }
                     }
                     animate={
@@ -611,8 +690,8 @@ export const EventAnnouncementDialog: React.FC = () => {
                         : {
                             opacity: 1,
                             scale: 1,
-                            clipPath: "inset(0% 0% 0% 0% round 14px)",
-                            transition: { duration: 0.56, delay: 0.22, ease: REFINED_EASE },
+                            clipPath: "inset(0% 0% 0% 0% round 16px)",
+                            transition: { duration: 0.54, delay: 0.22, ease: REFINED_EASE },
                           }
                     }
                   >
@@ -633,35 +712,58 @@ export const EventAnnouncementDialog: React.FC = () => {
                     </button>
                   </motion.div>
 
-                  {/* Compact, Aligned Explanatory Info Cards Below Floor Plan */}
+                  {/* Three Elevated Information Cards Below Floor Plan */}
                   <motion.div
                     {...reveal(0.36, 6)}
                     aria-label="Floor plan key information"
-                    className="grid grid-cols-1 sm:grid-cols-3 gap-2.5"
+                    className="relative z-10 grid grid-cols-1 sm:grid-cols-3 gap-2.5"
                   >
-                    {PSG_EXPO_EVENT_CONFIG.mapHighlights.map((item) => (
-                      <div
-                        key={item.code}
-                        className="rounded-xl bg-white border border-[#D9E2EE] px-3 py-2.5 flex flex-col justify-between shadow-2xs"
-                      >
-                        <span className="font-mono text-[10px] font-bold uppercase tracking-[0.14em] text-[#2563EB] mb-1">
-                          {item.code}
-                        </span>
-                        <span className="font-sans text-xs font-medium text-[#27313A] leading-snug">
-                          {item.text}
-                        </span>
-                      </div>
-                    ))}
+                    {PSG_EXPO_EVENT_CONFIG.mapHighlights.map((item, idx) => {
+                      const CardIcon = idx === 0 ? Landmark : idx === 1 ? Star : Maximize2;
+                      return (
+                        <div key={item.code} className="caldim-event-metric-card">
+                          <span className="w-7 h-7 lg:w-8 lg:h-8 rounded-lg bg-[#EDF4FF] border border-[#DCEAFF] text-[#2563EB] flex items-center justify-center shrink-0 mt-0.5">
+                            <CardIcon size={14} strokeWidth={1.85} aria-hidden="true" />
+                          </span>
+                          <div className="min-w-0">
+                            <span className="block font-mono text-[10px] font-bold uppercase tracking-[0.14em] text-[#56616D]">
+                              {item.code}
+                            </span>
+                            <span
+                              className={`block font-sans leading-snug mt-0.5 ${
+                                idx === 0
+                                  ? "text-sm font-extrabold text-[#17191C]"
+                                  : "text-[11.5px] font-medium text-[#27313A]"
+                              }`}
+                            >
+                              {item.text}
+                            </span>
+                          </div>
+                        </div>
+                      );
+                    })}
                   </motion.div>
                 </div>
               </div>
 
-              {/* ── REFINED BOTTOM ACTION FOOTER ── */}
+              {/* ── REFINED WHITE FOOTER WITH SUBTLE GEOMETRIC BLUE ACCENT ── */}
               <div className="caldim-event-footer">
-                <p className="font-sans text-xs sm:text-[13.5px] font-medium text-[#56616D]">
-                  {PSG_EXPO_EVENT_CONFIG.closingLine}
+                <svg
+                  viewBox="0 0 1160 64"
+                  preserveAspectRatio="none"
+                  aria-hidden="true"
+                  className="absolute inset-0 w-full h-full pointer-events-none"
+                >
+                  <polygon points="0,64 260,64 430,0 180,0" fill="#EDF4FF" opacity="0.85" />
+                  <polygon points="260,64 480,64 620,0 430,0" fill="#DCEAFF" opacity="0.55" />
+                </svg>
+
+                <p className="relative z-10 inline-flex items-center gap-2 font-sans text-xs sm:text-[13.5px] font-semibold text-[#27313A]">
+                  <Handshake size={17} strokeWidth={1.85} className="text-[#2563EB] shrink-0" aria-hidden="true" />
+                  <span>{PSG_EXPO_EVENT_CONFIG.closingLine}</span>
                 </p>
-                <div className="flex flex-col-reverse sm:flex-row items-stretch sm:items-center gap-2.5">
+
+                <div className="relative z-10 flex flex-col-reverse sm:flex-row items-stretch sm:items-center gap-2.5">
                   <a
                     id="caldim-event-venue-directions"
                     href={PSG_EXPO_EVENT_CONFIG.secondaryCtaHref}
@@ -670,11 +772,12 @@ export const EventAnnouncementDialog: React.FC = () => {
                     aria-label="Get Venue Directions to CODISSIA Hall B, Coimbatore on Google Maps"
                     className="caldim-event-btn-secondary w-full sm:w-auto"
                   >
+                    <MapPin size={14} strokeWidth={2} className="text-[#2563EB] shrink-0" aria-hidden="true" />
                     <span>{PSG_EXPO_EVENT_CONFIG.secondaryCtaLabel}</span>
-                    <ArrowUpRight
+                    <ChevronRight
                       size={14}
                       strokeWidth={2}
-                      className="caldim-event-btn-secondary-icon text-[#2563EB]"
+                      className="caldim-event-btn-secondary-icon text-[#56616D]"
                       aria-hidden="true"
                     />
                   </a>
@@ -686,9 +789,9 @@ export const EventAnnouncementDialog: React.FC = () => {
                     className="caldim-event-btn-primary w-full sm:w-auto"
                   >
                     <span>{PSG_EXPO_EVENT_CONFIG.primaryCtaLabel}</span>
-                    <ArrowRight
+                    <ChevronRight
                       size={15}
-                      strokeWidth={2}
+                      strokeWidth={2.2}
                       className="caldim-event-btn-primary-arrow"
                       aria-hidden="true"
                     />

@@ -1,9 +1,10 @@
 /* ═══════════════════════════════════════════════════════════════════════════
-   CALDIM CLASSIC ENTERPRISE EVENT INVITATION — ISOLATED STYLES
-   Completely independent of page scroll containers and butterfly sections.
-   Palette: White #FFFFFF · Frost #F8FAFC · Soft Sky #EDF4FF · Light Blue #DCEAFF
-            Midnight Slate #27313A · Deep Black #17191C · Secondary #56616D
-            Border #D9E2EE · Corporate Blue #2563EB
+   CALDIM MODERN SWISS CORPORATE + ARCHITECTURAL GEOMETRIC — POPUP STYLES
+   Scoped exclusively to EventAnnouncementDialog.
+   Approved Palette:
+     Soft Sky Blue #EDF4FF · Light Blue #DCEAFF · White #FFFFFF
+     Midnight Slate #27313A · Deep Black #17191C · Muted Slate #56616D
+     Border Grey #D9E2EE · Corporate Blue Accent #2563EB
    ═══════════════════════════════════════════════════════════════════════════ */
 
 .caldim-event-backdrop {
@@ -27,11 +28,11 @@
 
 @media (min-width: 1024px) {
   .caldim-event-backdrop {
-    padding: 28px;
+    padding: 26px;
   }
 }
 
-/* Main Dialog Shell */
+/* Main Wide Modal Shell */
 .caldim-event-dialog {
   position: relative;
   width: 100%;
@@ -40,18 +41,18 @@
   display: flex;
   flex-direction: column;
   overflow: hidden;
-  background-color: #ffffff;
+  background: linear-gradient(135deg, #ffffff 0%, #f5f9ff 55%, #edf4ff 100%);
   text-align: left;
   border-radius: 0;
   border: none;
   box-shadow:
-    0 32px 80px -12px rgba(23, 25, 28, 0.24),
-    0 8px 24px -4px rgba(37, 99, 235, 0.06);
+    0 32px 76px -14px rgba(23, 25, 28, 0.28),
+    0 10px 28px -6px rgba(37, 99, 235, 0.08);
 }
 
 @media (min-width: 768px) {
   .caldim-event-dialog {
-    width: min(1140px, calc(100vw - 2.25rem));
+    width: min(1160px, calc(100vw - 2.25rem));
     height: auto;
     max-height: 92dvh;
     border-radius: 22px;
@@ -61,19 +62,28 @@
 
 @media (min-width: 1024px) {
   .caldim-event-dialog {
-    width: min(1140px, calc(100vw - 3.5rem));
+    width: min(1160px, calc(100vw - 3.25rem));
   }
 }
 
-/* Close Control pinned in top-right of the entire dialog */
+/* Geometric Architectural Background Layer */
+.caldim-event-arch-bg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 0;
+}
+
+/* Floating Circular Close Control */
 .caldim-event-close-btn {
   position: absolute;
   top: calc(14px + env(safe-area-inset-top, 0px));
   right: 14px;
-  z-index: 25;
-  width: 38px;
-  height: 38px;
-  border-radius: 11px;
+  z-index: 30;
+  width: 36px;
+  height: 36px;
+  border-radius: 9999px;
   background-color: #ffffff;
   border: 1px solid #d9e2ee;
   color: #27313a;
@@ -81,7 +91,7 @@
   align-items: center;
   justify-content: center;
   cursor: pointer;
-  box-shadow: 0 2px 8px rgba(23, 25, 28, 0.05);
+  box-shadow: 0 4px 12px rgba(23, 25, 28, 0.08);
   transition:
     background-color 200ms ease,
     border-color 200ms ease,
@@ -97,7 +107,7 @@
   background-color: #edf4ff;
   border-color: rgba(37, 99, 235, 0.45);
   color: #17191c;
-  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.1);
+  box-shadow: 0 6px 14px rgba(37, 99, 235, 0.14);
 }
 
 .caldim-event-close-btn:hover svg {
@@ -111,13 +121,15 @@
 
 @media (min-width: 768px) {
   .caldim-event-close-btn {
-    top: 18px;
-    right: 18px;
+    top: 16px;
+    right: 16px;
   }
 }
 
 /* Scrollable Split Body */
 .caldim-event-split-body {
+  position: relative;
+  z-index: 10;
   flex: 1 1 auto;
   min-height: 0;
   overflow-y: auto;
@@ -135,40 +147,41 @@
   }
 }
 
-/* Left Editorial Column (~41-43%) */
+/* Left Invitation Panel (~44%) */
 .caldim-event-left {
+  position: relative;
   width: 100%;
   padding: 20px 20px 18px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   gap: 16px;
-  background-color: #ffffff;
+  background: transparent;
 }
 
 @media (min-width: 768px) {
   .caldim-event-left {
-    width: 43%;
+    width: 45%;
     flex-shrink: 0;
-    padding: 24px 26px 22px;
-    border-right: 1px solid #d9e2ee;
-    gap: 14px;
+    padding: 26px 26px 22px;
+    gap: 16px;
   }
 }
 
 @media (min-width: 1024px) {
   .caldim-event-left {
-    width: 41%;
-    padding: 28px 32px 24px;
-    gap: 16px;
+    width: 44%;
+    padding: 30px 32px 24px;
+    gap: 18px;
   }
 }
 
-/* Right Exhibition Floor-Plan Column (~57-59%) */
+/* Right Floor-Plan Panel (~56%) */
 .caldim-event-right {
+  position: relative;
   width: 100%;
-  padding: 18px 20px 22px;
-  background-color: #f8fafc;
+  padding: 18px 20px 20px;
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.88) 0%, rgba(237, 244, 255, 0.72) 100%);
   border-top: 1px solid #d9e2ee;
   display: flex;
   flex-direction: column;
@@ -178,39 +191,77 @@
 
 @media (min-width: 768px) {
   .caldim-event-right {
-    width: 57%;
+    width: 55%;
     border-top: none;
-    padding: 24px 26px 22px;
+    border-left: 1px solid rgba(217, 226, 238, 0.9);
+    padding: 24px 24px 20px;
+    box-shadow: -10px 0 28px -18px rgba(23, 25, 28, 0.14);
     gap: 14px;
   }
 }
 
 @media (min-width: 1024px) {
   .caldim-event-right {
-    width: 59%;
-    padding: 28px 32px 24px;
+    width: 56%;
+    padding: 26px 28px 22px;
     gap: 14px;
   }
 }
 
-/* Refined Floor-Plan Studio Card */
+/* Floating Horizontal Event Details Card */
+.caldim-event-info-card {
+  border-radius: 14px;
+  border: 1px solid #d9e2ee;
+  background-color: #ffffff;
+  box-shadow:
+    0 10px 26px -10px rgba(23, 25, 28, 0.09),
+    0 2px 6px rgba(37, 99, 235, 0.04);
+}
+
+/* Dark Architectural Exhibition Stall Banner */
+.caldim-event-stall-banner {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid rgba(39, 49, 58, 0.9);
+  background: linear-gradient(125deg, #17191c 0%, #27313a 62%, #1d3557 100%);
+  color: #ffffff;
+  box-shadow:
+    0 14px 28px -10px rgba(23, 25, 28, 0.34),
+    0 4px 12px -4px rgba(37, 99, 235, 0.14);
+}
+
+/* Diagonal Architectural Image Clip Inside Banner */
+.caldim-event-stall-photo-wrap {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 50%;
+  pointer-events: none;
+  overflow: hidden;
+  clip-path: polygon(28% 0, 100% 0, 100% 100%, 0% 100%);
+}
+
+/* Large White Framed Floor-Plan Container */
 .caldim-event-map-trigger {
   position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
   width: 100%;
-  border-radius: 14px;
+  border-radius: 16px;
   background-color: #ffffff;
-  border: 1px solid #d9e2ee;
+  border: 1.5px solid #dceaff;
   padding: 10px;
   box-shadow:
-    0 8px 24px -6px rgba(23, 25, 28, 0.06),
-    0 2px 6px rgba(23, 25, 28, 0.03);
+    0 14px 32px -12px rgba(23, 25, 28, 0.1),
+    0 4px 12px rgba(37, 99, 235, 0.06);
   cursor: pointer;
   transition:
     border-color 220ms ease,
-    box-shadow 220ms ease;
+    box-shadow 220ms ease,
+    transform 240ms cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 @media (min-width: 1024px) {
@@ -221,9 +272,10 @@
 
 .caldim-event-map-trigger:hover {
   border-color: #2563eb;
+  transform: translateY(-1px);
   box-shadow:
-    0 14px 32px -8px rgba(37, 99, 235, 0.14),
-    0 2px 8px rgba(23, 25, 28, 0.04);
+    0 18px 36px -10px rgba(37, 99, 235, 0.16),
+    0 4px 12px rgba(23, 25, 28, 0.06);
 }
 
 .caldim-event-map-trigger:focus-visible {
@@ -235,40 +287,73 @@
   display: block;
   width: 100%;
   height: auto;
-  max-height: 290px;
+  max-height: 265px;
   object-fit: contain;
   margin-left: auto;
   margin-right: auto;
+  border-radius: 8px;
 }
 
 @media (min-width: 768px) {
   .caldim-event-map-preview {
-    max-height: 330px;
+    max-height: 300px;
   }
 }
 
 @media (min-width: 1024px) {
   .caldim-event-map-preview {
-    max-height: 400px;
+    max-height: 355px;
   }
 }
 
+/* Three Elevated Information Cards Below Floor Plan */
+.caldim-event-metric-card {
+  border-radius: 14px;
+  background-color: #ffffff;
+  border: 1px solid #d9e2ee;
+  padding: 9px 10px;
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  box-shadow:
+    0 6px 18px -8px rgba(23, 25, 28, 0.08),
+    0 2px 6px rgba(37, 99, 235, 0.03);
+  transition:
+    border-color 200ms ease,
+    box-shadow 200ms ease,
+    transform 200ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (min-width: 1024px) {
+  .caldim-event-metric-card {
+    padding: 11px 12px;
+    gap: 10px;
+  }
+}
+
+.caldim-event-metric-card:hover {
+  border-color: rgba(37, 99, 235, 0.38);
+  box-shadow: 0 10px 22px -8px rgba(37, 99, 235, 0.14);
+  transform: translateY(-1px);
+}
+
+/* Explore Floor Plan Pill Button */
 .caldim-event-explore-btn {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  height: 32px;
-  padding: 0 11px;
-  border-radius: 8px;
+  gap: 7px;
+  height: 34px;
+  padding: 0 13px;
+  border-radius: 10px;
   background-color: #ffffff;
   border: 1px solid #d9e2ee;
-  font-family: var(--font-mono), ui-monospace, monospace;
-  font-size: 10.5px;
+  font-family: var(--font-sans), sans-serif;
+  font-size: 12px;
   font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: #2563eb;
+  letter-spacing: -0.01em;
+  color: #27313a;
   cursor: pointer;
+  box-shadow: 0 2px 8px rgba(23, 25, 28, 0.05);
   transition:
     background-color 200ms ease,
     border-color 200ms ease,
@@ -279,8 +364,8 @@
 .caldim-event-explore-btn:hover {
   background-color: #edf4ff;
   border-color: #2563eb;
-  color: #1d4ed8;
-  box-shadow: 0 3px 10px rgba(37, 99, 235, 0.1);
+  color: #17191c;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.12);
 }
 
 .caldim-event-explore-btn:focus-visible {
@@ -292,14 +377,16 @@
   transition: transform 220ms cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-.caldim-event-explore-btn:hover .caldim-event-explore-arrow,
-.caldim-event-map-trigger:hover .caldim-event-explore-arrow {
-  transform: translate3d(2px, -2px, 0);
+.caldim-event-explore-btn:hover .caldim-event-explore-arrow {
+  transform: translate3d(2px, 0, 0);
 }
 
-/* Aligned Footer Action Bar */
+/* Refined White Footer with Subtle Geometric Blue Accent */
 .caldim-event-footer {
+  position: relative;
+  z-index: 15;
   flex-shrink: 0;
+  overflow: hidden;
   background-color: #ffffff;
   border-top: 1px solid #d9e2ee;
   padding: 12px 20px calc(12px + env(safe-area-inset-bottom, 0px));
@@ -310,7 +397,7 @@
 
 @media (min-width: 768px) {
   .caldim-event-footer {
-    padding: 14px 26px;
+    padding: 13px 26px;
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
@@ -320,7 +407,7 @@
 
 @media (min-width: 1024px) {
   .caldim-event-footer {
-    padding: 15px 32px;
+    padding: 14px 32px;
   }
 }
 
@@ -333,9 +420,9 @@
   height: 42px;
   padding: 0 20px;
   border-radius: 10px;
-  background-color: #27313a;
+  background-color: #17191c;
   color: #ffffff;
-  border: 1px solid #27313a;
+  border: 1px solid #17191c;
   font-family: var(--font-sans), sans-serif;
   font-size: 13px;
   font-weight: 600;
@@ -349,9 +436,9 @@
 }
 
 .caldim-event-btn-primary:hover {
-  background-color: #17191c;
-  border-color: #17191c;
-  box-shadow: 0 6px 16px rgba(23, 25, 28, 0.16);
+  background-color: #27313a;
+  border-color: #27313a;
+  box-shadow: 0 6px 16px rgba(23, 25, 28, 0.18);
 }
 
 .caldim-event-btn-primary:focus-visible {
@@ -384,6 +471,7 @@
   letter-spacing: -0.01em;
   text-decoration: none;
   cursor: pointer;
+  box-shadow: 0 2px 6px rgba(23, 25, 28, 0.04);
   transition:
     background-color 220ms ease,
     border-color 220ms ease,
@@ -395,7 +483,7 @@
   background-color: #edf4ff;
   border-color: #2563eb;
   color: #17191c;
-  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.08);
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.1);
 }
 
 .caldim-event-btn-secondary:focus-visible {
@@ -408,7 +496,7 @@
 }
 
 .caldim-event-btn-secondary:hover .caldim-event-btn-secondary-icon {
-  transform: translate3d(2px, -2px, 0);
+  transform: translate3d(2px, 0, 0);
 }
 
 /* ── ENLARGED INTERACTIVE FLOOR-PLAN LIGHTBOX VIEWER ── */
@@ -475,6 +563,7 @@
   .caldim-event-close-btn,
   .caldim-event-close-btn svg,
   .caldim-event-map-trigger,
+  .caldim-event-metric-card,
   .caldim-event-explore-btn,
   .caldim-event-explore-arrow,
   .caldim-event-btn-primary,
