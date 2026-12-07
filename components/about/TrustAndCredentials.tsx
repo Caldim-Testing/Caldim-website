@@ -1,42 +1,17 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
-import { createPortal } from "react-dom";
+import React from "react";
 import Image from "next/image";
-import {
-  ShieldCheck,
-  Award,
-  Maximize2,
-  X,
-  FileText,
-  Lock,
-  ExternalLink,
-} from "lucide-react";
+import { Award, FileText, Lock } from "lucide-react";
 import { SectionEyebrow, MaskedHeading, StaggerText } from "@/components/animations/Animations";
 import { TrustedCompaniesMarquee } from "@/components/sections/TrustedCompaniesMarquee";
 import { Button } from "@/components/ui/Button";
 
 const DUNS_PROFILE_URL =
   "https://profiles.dunsregistered.com/IndiaBasicProfile.aspx?PaArea=Email&SealkeyQ=E38723204810";
+const DUNS_CERTIFICATE_PDF_URL = "/credentials/duns-certificate.pdf";
 
 export const TrustAndCredentials: React.FC = () => {
-  const [showModal, setShowModal] = useState<boolean>(false);
-  const [mounted, setMounted] = useState<boolean>(false);
-
-  useEffect(() => {
-    setMounted(true);
-  }, []);
-
-  useEffect(() => {
-    if (showModal) {
-      document.body.style.overflow = "hidden";
-    } else {
-      document.body.style.overflow = "";
-    }
-    return () => {
-      document.body.style.overflow = "";
-    };
-  }, [showModal]);
 
   const credentialDetails = [
     { label: "Registered Entity", value: "CALDIM ENGINEERING PRIVATE LIMITED" },
@@ -132,13 +107,14 @@ export const TrustAndCredentials: React.FC = () => {
 
             <div className="flex flex-wrap items-center gap-4 pt-4 border-t border-[#D9E2EE]/60">
               <Button
-                type="button"
-                onClick={() => setShowModal(true)}
+                href={DUNS_CERTIFICATE_PDF_URL}
+                target="_blank"
+                rel="noopener noreferrer"
                 variant="primary"
                 size="sm"
               >
-                <Maximize2 size={14} className="mr-1.5" />
-                <span>Inspect Official Certificate</span>
+                <FileText size={14} className="mr-1.5" />
+                <span>View Official Certificate</span>
               </Button>
 
               <Button
@@ -156,9 +132,12 @@ export const TrustAndCredentials: React.FC = () => {
 
           {/* Right Column (5 cols): Official Certificate Preview Thumbnail */}
           <div className="lg:col-span-5 bg-[#F8FAFC] rounded-3xl p-6 sm:p-8 border border-[#D9E2EE] flex flex-col items-center justify-center text-center">
-            <div
-              onClick={() => setShowModal(true)}
-              className="group relative w-full aspect-[3/4] max-w-[280px] bg-white rounded-2xl shadow-md border border-[#D9E2EE] overflow-hidden cursor-pointer hover:shadow-xl transition-all duration-300 hover:scale-[1.02]"
+            <a
+              href={DUNS_CERTIFICATE_PDF_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="View Official D-U-N-S Registration Certificate PDF"
+              className="block group relative w-full aspect-[3/4] max-w-[280px] bg-white rounded-2xl shadow-md border border-[#D9E2EE] overflow-hidden cursor-pointer hover:shadow-xl transition-all duration-300 hover:scale-[1.02] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#27313A] focus-visible:ring-offset-2"
             >
               <Image
                 src="/credentials/duns-certificate.png"
@@ -169,10 +148,10 @@ export const TrustAndCredentials: React.FC = () => {
                 sizes="(max-width: 768px) 100vw, 30vw"
               />
               <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col items-center justify-center gap-2 text-white p-4">
-                <Maximize2 size={24} />
-                <span className="font-sans text-xs font-bold">Click to Expand Certificate</span>
+                <FileText size={24} />
+                <span className="font-sans text-xs font-bold">View Official Certificate</span>
               </div>
-            </div>
+            </a>
 
             <div className="mt-4 flex items-center gap-2 text-xs font-mono font-semibold text-[#56616D]">
               <Lock size={13} className="text-[#56616D]" />
@@ -182,68 +161,6 @@ export const TrustAndCredentials: React.FC = () => {
         </div>
       </div>
 
-      {/* Official Certificate Fullscreen Modal */}
-      {mounted &&
-        showModal &&
-        createPortal(
-          <div
-            className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 backdrop-blur-sm p-4 sm:p-6"
-            onClick={() => setShowModal(false)}
-          >
-            <div
-              className="relative max-w-4xl w-full max-h-[90vh] bg-white rounded-3xl p-6 overflow-hidden flex flex-col shadow-2xl"
-              onClick={(e) => e.stopPropagation()}
-            >
-              <div className="flex items-center justify-between pb-4 border-b border-[#D9E2EE] mb-4">
-                <div>
-                  <h3 className="font-display text-xl font-bold text-[#27313A]">
-                    D-U-N-S® Registration Certificate
-                  </h3>
-                  <p className="font-mono text-xs text-[#56616D]">
-                    CALDIM ENGINEERING PRIVATE LIMITED • 86-039-9952
-                  </p>
-                </div>
-                <button
-                  onClick={() => setShowModal(false)}
-                  className="p-2 rounded-full bg-[#F1F5F9] hover:bg-[#D9E2EE] text-[#27313A] transition-colors cursor-pointer"
-                >
-                  <X size={18} />
-                </button>
-              </div>
-
-              <div className="relative flex-1 min-h-[450px] w-full rounded-2xl bg-[#F8FAFC] overflow-hidden flex items-center justify-center">
-                <Image
-                  src="/credentials/duns-certificate.png"
-                  alt="Official Dun and Bradstreet Certificate"
-                  fill
-                  unoptimized
-                  className="object-contain"
-                />
-              </div>
-
-              <div className="flex items-center justify-between pt-4 mt-4 border-t border-[#D9E2EE]">
-                <a
-                  href="/credentials/duns-certificate.pdf"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 text-xs font-bold text-[#27313A] hover:underline"
-                >
-                  <FileText size={14} />
-                  <span>Open Full PDF Document</span>
-                </a>
-                <Button
-                  type="button"
-                  onClick={() => setShowModal(false)}
-                  variant="primary"
-                  size="sm"
-                >
-                  Close
-                </Button>
-              </div>
-            </div>
-          </div>,
-          document.body
-        )}
     </section>
   );
 };

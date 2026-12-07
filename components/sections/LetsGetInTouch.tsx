@@ -2,10 +2,11 @@
 
 import React, { useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
-import { Phone, Mail, MapPin, Send, ArrowRight, CheckCircle2, AlertCircle, Loader2 } from "lucide-react";
+import { Phone, Mail, Send, ArrowRight, CheckCircle2, AlertCircle, Loader2 } from "lucide-react";
 import { TrustedCompaniesMarquee, TRUSTED_CLIENTS } from "./TrustedCompaniesMarquee";
 import { Button } from "@/components/ui/Button";
 import { SectionEyebrow, MaskedHeading, StaggerText } from "@/components/animations/Animations";
+import { OfficeLocationsList } from "@/components/shared/OfficeLocationsList";
 
 export interface LetsGetInTouchProps {
   className?: string;
@@ -171,20 +172,8 @@ export const LetsGetInTouch: React.FC<LetsGetInTouchProps> = ({ className = "" }
                   </div>
                 </div>
 
-                {/* Office Address */}
-                <div className="flex items-start gap-3">
-                  <div className="w-9 h-9 rounded-lg bg-white border border-[#D9E2EE] flex items-center justify-center text-orange-600 shadow-2xs shrink-0 mt-0.5">
-                    <MapPin size={16} />
-                  </div>
-                  <div>
-                    <span className="font-mono text-[10.5px] font-semibold text-[#56616D] uppercase tracking-wider block">
-                      Office Address
-                    </span>
-                    <p className="font-sans text-xs text-[#56616D] leading-snug">
-                      Minimac Business Centre #118, First Floor, Arcot Road, Ramapuram, Chennai – 600087, Tamil Nadu, India
-                    </p>
-                  </div>
-                </div>
+                {/* Office Locations */}
+                <OfficeLocationsList variant="touch" headingAs="h3" className="pt-0.5" />
 
               </div>
             </div>

@@ -3,7 +3,6 @@
 import React from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import {
-  MapPin,
   Clock,
   Phone,
   Mail,
@@ -16,19 +15,20 @@ import {
   StaggerText,
 } from "@/components/animations/Animations";
 import { Button } from "@/components/ui/Button";
+import { OfficeLocationsList } from "@/components/shared/OfficeLocationsList";
+import { HEAD_OFFICE_ADDRESS } from "@/lib/officeLocations";
 
-// ── Verified CALDIM Location Coordinates & Links ──────────────────────────────
-const VERIFIED_OFFICE_ADDRESS =
-  "Minimac Business Centre #118, First Floor, Arcot Road, Ramapuram, Chennai – 600087, Tamil Nadu, India.";
+// ── Head Office Google Maps Links (Derived from Head Office Address) ──────────
+const HEAD_OFFICE_MAPS_QUERY = encodeURIComponent(HEAD_OFFICE_ADDRESS);
 
 const GOOGLE_MAPS_EMBED_URL =
-  "https://maps.google.com/maps?q=Minimac+Business+Centre+118+Arcot+Road+Ramapuram+Chennai+600087&t=&z=15&ie=UTF8&iwloc=&output=embed";
+  `https://maps.google.com/maps?q=${HEAD_OFFICE_MAPS_QUERY}&t=&z=15&ie=UTF8&iwloc=&output=embed`;
 
 const GOOGLE_MAPS_SEARCH_URL =
-  "https://maps.google.com/?q=Minimac+Business+Centre+118+Arcot+Road+Ramapuram+Chennai+600087";
+  `https://maps.google.com/?q=${HEAD_OFFICE_MAPS_QUERY}`;
 
 const GOOGLE_MAPS_DIRECTIONS_URL =
-  "https://www.google.com/maps/dir/?api=1&destination=Minimac+Business+Centre+118+Arcot+Road+Ramapuram+Chennai+600087";
+  `https://www.google.com/maps/dir/?api=1&destination=${HEAD_OFFICE_MAPS_QUERY}`;
 
 export const OfficeLocation: React.FC = () => {
   const shouldReduceMotion = useReducedMotion();
@@ -74,7 +74,7 @@ export const OfficeLocation: React.FC = () => {
           <div className="lg:col-span-8 flex flex-col">
             <div className="relative w-full h-[360px] sm:h-[440px] lg:h-[480px] rounded-2xl overflow-hidden border border-[#D9E2EE] bg-[#F3F7FC]">
               <iframe
-                title="CALDIM Engineering Headquarters - Minimac Business Centre, Chennai"
+                title="CALDIM Engineering Headquarters - Minimac Center, Valasaravakkam, Chennai"
                 src={GOOGLE_MAPS_EMBED_URL}
                 width="100%"
                 height="100%"
@@ -90,14 +90,12 @@ export const OfficeLocation: React.FC = () => {
             <div className="flex flex-wrap items-center justify-between gap-3 pt-3.5 text-xs font-mono text-[#56616D]">
               <div className="flex items-center gap-2">
                 <span className="w-2 h-2 rounded-full bg-[#2563EB]" aria-hidden="true" />
-                <span>Minimac Business Centre · Ramapuram, Chennai</span>
+                <span>Minimac Center · Valasaravakkam, Chennai</span>
               </div>
               <div className="flex items-center gap-2">
-                <span>13.0315° N, 80.1818° E</span>
-                <span className="text-[#D9E2EE]" aria-hidden="true">|</span>
                 <span className="inline-flex items-center gap-1 text-emerald-700 font-semibold">
                   <CheckCircle2 size={12} aria-hidden="true" />
-                  <span>Verified Google Marker</span>
+                  <span>Chennai Head Office</span>
                 </span>
               </div>
             </div>
@@ -122,17 +120,12 @@ export const OfficeLocation: React.FC = () => {
               {/* Clean Divided Information List */}
               <div className="divide-y divide-[#D9E2EE]">
                 
-                {/* Address */}
-                <div className="py-3.5 sm:py-4 flex items-start gap-3">
-                  <MapPin size={16} className="text-[#2563EB] shrink-0 mt-0.5" aria-hidden="true" />
-                  <div>
-                    <span className="font-mono text-[10.5px] font-bold uppercase tracking-[0.14em] text-[#56616D] block mb-0.5">
-                      Office Address
-                    </span>
-                    <p className="font-sans text-xs sm:text-sm text-[#27313A] leading-relaxed font-medium">
-                      {VERIFIED_OFFICE_ADDRESS}
-                    </p>
-                  </div>
+                {/* Office Locations */}
+                <div className="py-3.5 sm:py-4 space-y-2.5">
+                  <span className="font-mono text-[10.5px] font-bold uppercase tracking-[0.14em] text-[#56616D] block">
+                    Office Locations
+                  </span>
+                  <OfficeLocationsList variant="office-panel" headingAs="h4" />
                 </div>
 
                 {/* Telephone */}

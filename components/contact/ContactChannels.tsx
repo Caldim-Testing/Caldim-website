@@ -9,6 +9,7 @@ import {
   MaskedHeading,
   StaggerText,
 } from "@/components/animations/Animations";
+import { OfficeLocationsList } from "@/components/shared/OfficeLocationsList";
 
 export const ContactChannels: React.FC = () => {
   const shouldReduceMotion = useReducedMotion();
@@ -144,13 +145,11 @@ export const ContactChannels: React.FC = () => {
                 </span>
               </div>
 
-              <h3 className="font-display text-xl font-bold text-[#27313A] tracking-tight mb-2">
+              <h3 className="font-display text-xl font-bold text-[#27313A] tracking-tight mb-3">
                 Chennai &amp; Hosur, India
               </h3>
 
-              <p className="font-sans text-sm text-[#56616D] leading-relaxed font-normal">
-                Minimac Business Centre #118, First Floor, Arcot Road, Ramapuram, Chennai – 600087, Tamil Nadu, India.
-              </p>
+              <OfficeLocationsList variant="channels" headingAs="h4" />
             </div>
 
             <div>

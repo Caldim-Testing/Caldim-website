@@ -9,10 +9,11 @@ import {
   MapPin,
   ShieldCheck,
   Building,
-  FileText,
+  Building2,
   ArrowUp,
 } from "lucide-react";
 import { ExactCloudBoundary } from "@/components/shared/ExactCloudBoundary";
+import { OFFICE_LOCATIONS } from "@/lib/officeLocations";
 
 interface FooterLink {
   label: string;
@@ -71,14 +72,7 @@ export const Footer: React.FC<FooterProps> = ({ className = "" }) => {
             className="caldim-backtotop-trigger group inline-flex items-center gap-1.5 min-h-[44px] px-2.5 py-2 -ml-2.5 sm:ml-0 sm:-mr-2.5 rounded-xl text-[12.5px] sm:text-[13.5px] font-sans font-medium text-[#56616D] hover:text-[#17191C] hover:bg-white/45 transition-[background-color,color] duration-200 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#2563EB] focus-visible:ring-offset-2 focus-visible:ring-offset-[#CFD9EE]"
           >
             <span className="relative tracking-tight leading-snug text-left sm:text-right">
-              <span>Sh*t! I&apos;ve gone too far… </span>
-              <span
-                className="caldim-backtotop-emoji mx-0.5 text-[15px] leading-none align-middle"
-                aria-hidden="true"
-              >
-                🙈
-              </span>
-              <span> Take me back up</span>
+              <span>That&apos;s a wrap! Ready for another look?</span>
               <span
                 aria-hidden="true"
                 className="block h-[1.5px] bg-[#2563EB]/75 scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-250 ease-out mt-0.5 motion-reduce:transition-none"
@@ -214,15 +208,6 @@ export const Footer: React.FC<FooterProps> = ({ className = "" }) => {
                 </div>
               </div>
 
-              <div className="pt-2 border-t border-[#D9E2EE] text-xs space-y-1">
-                <div className="flex items-start gap-2">
-                  <MapPin size={13} className="text-[#17191C] shrink-0 mt-0.5" />
-                  <span className="text-[11.5px] text-[#56616D] leading-snug">
-                    Minimac Business Centre #118, First Floor, Arcot Road, Ramapuram, Chennai – 600087, Tamil Nadu, India
-                  </span>
-                </div>
-              </div>
-
               <div className="pt-2 border-t border-[#D9E2EE] flex flex-wrap items-center gap-4 text-xs font-sans">
                 <a
                   href="mailto:support@caldimengg.in"
@@ -242,6 +227,67 @@ export const Footer: React.FC<FooterProps> = ({ className = "" }) => {
             </div>
           </div>
         </div>
+
+        {/* ── Dedicated Dual-Location Footer Section ── */}
+        <section
+          aria-labelledby="footer-locations-heading"
+          className="py-10 sm:py-12 border-b border-[#D9E2EE]"
+        >
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-2.5 mb-6 sm:mb-7">
+            <div>
+              <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.16em] text-[#56616D] block mb-1.5">
+                LOCATION &amp; INFORMATION
+              </span>
+              <h3
+                id="footer-locations-heading"
+                className="font-display text-2xl sm:text-[26px] font-extrabold text-[#17191C] tracking-tight leading-tight"
+              >
+                Find us across India.
+              </h3>
+            </div>
+            <p className="font-sans text-xs sm:text-[13.5px] text-[#56616D] leading-relaxed">
+              Two locations. One engineering vision.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
+            {OFFICE_LOCATIONS.map((office) => (
+              <div
+                key={office.id}
+                className="rounded-2xl bg-white/80 backdrop-blur-xs border border-[#D9E2EE] p-5 sm:p-6 shadow-2xs flex flex-col justify-between gap-4 min-w-0"
+              >
+                <div className="space-y-2.5">
+                  <div className="flex items-center justify-between gap-3">
+                    <span className="inline-flex items-center gap-1.5 font-mono text-[10.5px] font-bold uppercase tracking-[0.14em] text-[#56616D]">
+                      <Building2 size={13} className="text-[#17191C] shrink-0" aria-hidden="true" />
+                      <span>{office.footerLabel}</span>
+                    </span>
+                    <MapPin size={14} className="text-[#2563EB] shrink-0" aria-hidden="true" />
+                  </div>
+
+                  <h4 className="font-display text-lg sm:text-xl font-bold text-[#17191C] tracking-tight leading-snug">
+                    {office.city}
+                  </h4>
+
+                  <p className="font-sans text-xs sm:text-[13px] text-[#56616D] leading-relaxed break-words">
+                    {office.address}
+                  </p>
+                </div>
+
+                <div className="pt-3 border-t border-[#D9E2EE]/80 flex items-center">
+                  <a
+                    href={office.phoneHref}
+                    aria-label={`Call ${office.city} office (${office.footerLabel}) at ${office.phoneDisplay}`}
+                    className="inline-flex items-center gap-2 min-h-[40px] py-1 font-mono text-xs sm:text-[13px] font-semibold text-[#17191C] hover:text-[#2563EB] transition-colors"
+                  >
+                    <Phone size={13} className="text-[#2563EB] shrink-0" aria-hidden="true" />
+                    <span>{office.phoneDisplay}</span>
+                  </a>
+                </div>
+              </div>
+            ))}
+          </div>
+        </section>
 
         {/* ── Bottom Bar: Dynamic Copyright & Legal Links ── */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#56616D]">
