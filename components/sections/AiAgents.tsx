@@ -135,7 +135,7 @@ const agents: AgentRecord[] = [
   {
     id: "warehouse",
     code: "09",
-    title: "Warehouse Management",
+    title: "CAL Logistics",
     subtitle: "LOGISTICS AGENT",
     action: "Start Inventory",
     dialogue: [

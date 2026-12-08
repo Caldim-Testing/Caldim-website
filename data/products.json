@@ -750,78 +750,118 @@
   },
   {
     "id": "warehouse-management",
-    "name": "Warehouse Management",
-    "category": "Warehouse Execution & Logistics",
-    "tagline": "Smart Warehouse Execution. Zero Packing Errors.",
-    "description": "This product automates engine-to-accessory matching, packing, and dispatch workflows. Built for floor managers and dispatch operators in industrial manufacturing. Eliminates manual tracking errors and ensures strict dispatch discipline.",
-    "contents": "Handles the complete inbound-to-outbound warehouse flow — from barcode and QR scanner ingestion at the dock, through intelligent 3D bin allocation, to automated picking checklists and verified dispatch. Every packing and shipping step is traceable with real-time MSSQL sync, ensuring zero mis-shipments across high-volume bays.",
+    "name": "CAL Logistics",
+    "category": "3D Digital Twin Warehouse Execution, Logistics & Fleet ERP",
+    "tagline": "Unify 3D warehouse execution, inline transfers, dock operations, and fleet dispatch.",
+    "description": "CAL Logistics is an end-to-end warehouse execution and logistics platform combining an interactive 3D digital twin, multi-facility masters, inbound receiving with QC putaway, ATP inventory and handling units, inline transfers, dock and yard gate operations, and fleet dispatch with live GPS tracking.",
+    "contents": "CAL Logistics unifies facility configuration, SKU control, partner onboarding, inbound GRN and QC putaway, batch/lot/serial/handling-unit inventory, customer orders, within-warehouse and warehouse-to-warehouse inline transfers, operator picking task execution, packing and staging, dock/yard gate clearance, dispatch gate passes, AI route insights, freight spot bidding, and multi-tenant RBAC across fifteen integrated modules.",
     "color": "#14B8A6",
     "iconName": "Warehouse",
-    "videoTagline": "Watch Automated Barcode Logging & High-Speed Picking Demo",
-    "mediaTitle": "Warehouse Logistics & Aisle Optimization Matrix",
-    "architectureHighlight": "Sub-millisecond inventory bin indexing with 3D spatial coordinate routing.",
+    "videoTagline": "Watch Live 3D Digital Twin, Pick Path Guidance & End-to-End Logistics Execution",
+    "mediaTitle": "15-Module 3D Digital Twin WMS, Inline Transfer & Logistics Execution Suite",
+    "architectureHighlight": "Interactive 3D warehouse twin, transactional ATP & W2W inline stock reservations, TSK operator execution, dock/yard gate passes, and live GPS logistics tracking.",
+    "featuresHeading": "Important Modules & Explanations",
+    "featuresSubheading": "Explore the 15 operational modules powering 3D digital twin visibility, warehouse execution, inline transfers, dock clearance, and fleet logistics.",
     "metrics": [
-      "High-Speed Barcode & QR Scanner Telemetry Sync",
-      "Storage Aisle & Pallet Bay Space Optimization",
-      "Automated Picking Checklists & Shipping Verification",
-      "Zero Mis-Shipment Rate across High-Volume Bays"
+      "Interactive 3D Digital Twin & Operator Pick Path Guider",
+      "Multi-Facility Masters, Inbound GRN & Putaway QC Holds",
+      "ATP Inventory, Handling Units & W2W Inline Transfers",
+      "Dock/Yard Gate Clearance, Fleet Dispatch & GPS Marketplace"
     ],
     "unsplashUrl": "https://images.unsplash.com/photo-1553413077-190dd305871c?q=80&w=1920&auto=format&fit=crop",
     "videoUrl": "https://caldimproducts.com/Product%20Videos/WAREHOUSE%20MANAGEMENT.mp4",
     "capabilities": [
-      "Live Engine Tracking",
-      "Intelligent Pallet Packing",
-      "Automated ZPL Labeling",
-      "Strict Shipment Validation",
-      "Quick Exception Logging",
-      "ERP Data Synchronization"
+      "3D Digital Twin & Pick Path Guider",
+      "Multi-Facility & SKU Masters",
+      "Inbound GRN, Putaway & QC Holds",
+      "ATP Inventory & Handling Units",
+      "Inline Transfers & Task Execution",
+      "Packing, Staging & Dock/Yard Gate Ops",
+      "Fleet Dispatch, AI Routes & GPS Marketplace",
+      "RBAC, Multi-Tenant & Audit Logs"
     ],
     "features": [
       {
-        "title": "Live Engine Tracking",
-        "desc": "Tracks individual engines and accessories from the production line to final dispatch."
+        "title": "Dashboard & 3D Digital Twin (DashboardPage, WarehouseDigitalTwin3D, PickPathGuiderTab)",
+        "desc": "Live facility overview with an interactive 3D warehouse twin (zones, segregated storage sections, racks, bins, staging bays, dock doors), operations overview, and Operator Pick Path Guider showing active picking tasks with bright blinking bin targets and shortest pick paths."
       },
       {
-        "title": "Intelligent Pallet Packing",
-        "desc": "Associates engines with specific pallets and racks for optimal space utilization."
+        "title": "Warehouse & Location Master (WarehouseMasterPage, WarehouseModule)",
+        "desc": "Multi-facility setup wizard (All-in-One Studio): Facility details, Storage Types/Zones, Storage Sections, Storage Bins (Rack Generator & Single Bin), Picking Areas, Dock Doors, Staging Areas (Inbound/Outbound), Initial Quant placement, and 3D layout configuration."
       },
       {
-        "title": "Automated ZPL Labeling",
-        "desc": "Generates and prints barcode labels instantly directly at the packing workstation."
+        "title": "Product & Material Master (ProductMasterPage, ProductsModule)",
+        "desc": "Centralized SKU catalog with multi-facility assignment (warehouseIds), physical dimensions & weight, Inventory Control flags (Batch, Lot, Serial, Expiry, QC), Storage Rules (Ambient, Cold Chain, Frozen, Dry, Hazmat), and Packaging/UOM conversions."
       },
       {
-        "title": "Strict Shipment Validation",
-        "desc": "Validates loaded items against digital manifests to prevent incorrect shipments."
+        "title": "Customer Onboarding & Business Partners (CustomersPage, CustomersModule)",
+        "desc": "Manages Customers, Consignors (pickup origins), Consignees (delivery destinations), KYC documents, GST/PAN verification, and facility mappings."
       },
       {
-        "title": "Quick Exception Logging",
-        "desc": "Captures damaged goods reports and logs operational exceptions before dispatch."
+        "title": "Inbound & Receiving (InboundMasterPage, InboundModule)",
+        "desc": "End-to-end inbound workflow: Inbound Receipts, Gate Entry & Dock Assignment, Physical Receiving & QC inspection, Discrepancy management, and GRN posting."
       },
       {
-        "title": "ERP Data Synchronization",
-        "desc": "Syncs all warehouse operations in real time with enterprise MSSQL databases."
+        "title": "Putaway Management & Quality Inspection (PutawayMasterPage, QualityMasterPage)",
+        "desc": "Directs received stock to optimal storage bins and enforces inbound QC hold/quarantine/release workflows."
+      },
+      {
+        "title": "Inventory Management & Handling Units (InventoryMasterPage, HandlingUnitsPage, InventoryModule)",
+        "desc": "Tracks physical on-hand, available-to-promise (ATP), reserved, allocated, QC hold, quarantine, and damaged quantities per bin/batch/lot, with inter-bin transfers, cycle counts, adjustments, handling unit (pallet/carton) tracking, and full transaction ledger."
+      },
+      {
+        "title": "Order Management (OrdersPage, OrdersModule)",
+        "desc": "Creates and manages Customer Sales Orders, filtering SKUs from Finished Goods zones of the selected facility, with item quantities, UOMs, and fulfillment tracking."
+      },
+      {
+        "title": "Inline Order Transfer (InlineOrderTransferPage, InlineTransfersModule)",
+        "desc": "Manages production material requests for both Within Warehouse / Facility (manual Production Area, Line, Location) and Warehouse-to-Warehouse transfers. Supports live stock availability checks, transactional stock reservation, automatic Warehouse Execution picking task generation, W2W dispatch (IN_TRANSIT), partial/full receipt confirmation, cancellation with reservation release, and full audit trail."
+      },
+      {
+        "title": "Outbound Picking & Warehouse Task Execution (OutboundMasterPage, WarehouseExecutionPage, ExecutionModule)",
+        "desc": "Generates and assigns picking/internal-transfer tasks (TSK-...) to warehouse operators, tracks task start/scan/completion, and updates inventory."
+      },
+      {
+        "title": "Packing & Staging (PackingAndStagingPage)",
+        "desc": "Manages packing workstations, packing work orders, handling unit packing, and inbound/outbound staging area reconciliation."
+      },
+      {
+        "title": "Dock & Yard Management & Gate Operations (DockAndYardPage, GateOperationsPage)",
+        "desc": "Controls dock door scheduling, yard queue management, vehicle check-in/check-out, and outbound gate pass clearance."
+      },
+      {
+        "title": "Fleet, Dispatch, Routes & Shipments (Vehicles, Drivers, DispatchPage, RouteManagementPage, ShipmentsPage)",
+        "desc": "Manages vehicles and drivers, generates Dispatch Gate Passes (for both Customer Orders and Warehouse-to-Warehouse Inline Transfers with auto-filled source/destination warehouse pickup & drop locations), AI route insights, and shipment tracking."
+      },
+      {
+        "title": "Logistics Marketplace (LogisticsTruckPage)",
+        "desc": "Multi-role freight spot bidding and live GPS tracking across Shipper, Transporter, and Driver portals."
+      },
+      {
+        "title": "User Access, Roles & Platform Foundation (UserAccessPage, PlatformFoundationPage)",
+        "desc": "Role-based access control (RBAC), module permissions, multi-tenant company management, and audit logs."
       }
     ],
     "whyChoose": [
       {
-        "title": "Zero Dispatch Errors",
-        "desc": "Automated barcode validation ensures the right engine always goes to the right customer."
+        "title": "3D Digital Twin & Pick Path Precision",
+        "desc": "Visualize zones, racks, bins, docks, and shortest operator pick paths live in an interactive 3D facility twin."
       },
       {
-        "title": "Real-Time Traceability",
-        "desc": "Every engine movement is logged and visible on a live, centralized dashboard."
+        "title": "Transactional Inventory & QC Control",
+        "desc": "Track ATP, reserved, allocated, QC hold, quarantine, batch/lot/serial stock, and handling units with a complete ledger."
       },
       {
-        "title": "Cross-Platform Access",
-        "desc": "Run the system effortlessly on mobile devices, tablets, or industrial workstations."
+        "title": "Seamless Inline & W2W Transfers",
+        "desc": "Automate within-facility production issues and warehouse-to-warehouse IN_TRANSIT transfers with reservation safety."
       },
       {
-        "title": "Unalterable Audit Trails",
-        "desc": "Complete system event logs maintain total compliance and operational accountability."
+        "title": "Unified Dock, Gate & Fleet Dispatch",
+        "desc": "Connect dock scheduling, gate passes, AI route insights, and multi-role GPS freight tracking in one platform."
       }
     ],
     "theme": "dark",
-    "shortCategory": "Warehouse & Logistics",
+    "shortCategory": "WMS, 3D Twin & Logistics",
     "portfolioGroup": "operations"
   },
   {
@@ -1700,11 +1740,11 @@
   {
     "id": "interior-management",
     "name": "Interior Management",
-    "category": "VOOMET · Interior Design, Fit-Out & Turnkey Execution ERP",
+    "category": "Interior Design, Fit-Out & Turnkey Execution ERP",
     "shortCategory": "Interior SaaS ERP",
     "portfolioGroup": "operations",
     "tagline": "Manage every interior project from design to handover.",
-    "description": "Powered by VOOMET, Interior Management is an interior design, fit-out, and execution management platform for studios and turnkey contractors. It connects lead management, design approvals, BOQ and costing, procurement, inventory, site execution, finance, and client handover in one workspace.",
+    "description": "Interior Management is an interior design, fit-out, and execution management platform for studios and turnkey contractors. It connects lead management, design approvals, BOQ and costing, procurement, inventory, site execution, finance, and client handover in one workspace.",
     "contents": "VOOMET unifies the end-to-end interior project lifecycle—from lead capture, customer management, design studio moodboards/drawings, and parametric BOQ estimation to proposals, contracts, procurement, multi-warehouse inventory, Daily Progress Reports, change orders, quality snag checklists, handover dossiers, and GST financial reconciliation—backed by PostgreSQL 16, Prisma 5, and the Dash AI workspace.",
     "color": "#2563EB",
     "iconName": "Building2",

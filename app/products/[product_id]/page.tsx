@@ -33,6 +33,8 @@ interface ProductInfo {
   unsplashUrl?: string;
   videoUrl?: string;
   capabilities?: string[];
+  featuresHeading?: string;
+  featuresSubheading?: string;
   features?: FeatureItem[];
   whyChoose?: FeatureItem[];
 }
@@ -224,10 +226,11 @@ export default async function ProductDetailPage({
                 as="h2"
                 className="font-display text-3xl sm:text-4xl lg:text-[42px] font-extrabold text-[#27313A] tracking-tight leading-[1.08] mb-3"
               >
-                Key System Features
+                {product.featuresHeading || "Key System Features"}
               </MaskedHeading>
               <StaggerText className="font-sans text-base text-[#56616D] font-normal max-w-2xl leading-relaxed">
-                Deep-dive into the automated mechanics and capabilities built directly into the core engine.
+                {product.featuresSubheading ||
+                  "Deep-dive into the automated mechanics and capabilities built directly into the core engine."}
               </StaggerText>
             </div>
             <div className="grid-auto-fit-md">

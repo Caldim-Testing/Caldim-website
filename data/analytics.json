@@ -1,320 +1,21 @@
 {
   "pageViews": {
-    "/": 37,
-    "/about": 15,
+    "/": 90,
+    "/about": 16,
     "/services": 4,
-    "/products": 14,
+    "/products": 23,
     "/contact": 9,
     "/products/caltims": 2,
     "/industries": 4,
     "/admin": 3,
     "/admin/login": 1,
-    "/admin/analytics": 3
+    "/admin/analytics": 3,
+    "/products/warehouse-management": 1
   },
   "events": {
     "consultation_booked": 4
   },
   "logs": [
-    {
-      "timestamp": "2026-08-25T11:46:30.043Z",
-      "action": "Page View",
-      "details": "/products/caltims"
-    },
-    {
-      "timestamp": "2026-08-25T11:46:31.698Z",
-      "action": "Page View",
-      "details": "/contact"
-    },
-    {
-      "timestamp": "2026-08-25T11:46:36.089Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-08-25T11:46:38.745Z",
-      "action": "Page View",
-      "details": "/about"
-    },
-    {
-      "timestamp": "2026-08-25T11:46:40.144Z",
-      "action": "Page View",
-      "details": "/services"
-    },
-    {
-      "timestamp": "2026-08-25T11:46:41.879Z",
-      "action": "Page View",
-      "details": "/products"
-    },
-    {
-      "timestamp": "2026-08-25T11:46:41.886Z",
-      "action": "Page View",
-      "details": "/products/caltims"
-    },
-    {
-      "timestamp": "2026-08-25T11:46:43.015Z",
-      "action": "Page View",
-      "details": "/industries"
-    },
-    {
-      "timestamp": "2026-08-25T11:46:43.814Z",
-      "action": "Page View",
-      "details": "/contact"
-    },
-    {
-      "timestamp": "2026-08-25T11:47:01.835Z",
-      "action": "Page View",
-      "details": "/contact"
-    },
-    {
-      "timestamp": "2026-08-25T11:48:18.696Z",
-      "action": "Page View",
-      "details": "/contact"
-    },
-    {
-      "timestamp": "2026-08-25T11:48:29.621Z",
-      "action": "Page View",
-      "details": "/about"
-    },
-    {
-      "timestamp": "2026-08-25T11:49:24.472Z",
-      "action": "Page View",
-      "details": "/about"
-    },
-    {
-      "timestamp": "2026-08-25T11:50:15.474Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-08-25T11:50:22.684Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-08-25T11:50:26.455Z",
-      "action": "Page View",
-      "details": "/about"
-    },
-    {
-      "timestamp": "2026-08-25T11:50:33.126Z",
-      "action": "Page View",
-      "details": "/services"
-    },
-    {
-      "timestamp": "2026-08-25T11:50:42.957Z",
-      "action": "Page View",
-      "details": "/industries"
-    },
-    {
-      "timestamp": "2026-08-25T11:55:26.596Z",
-      "action": "Page View",
-      "details": "/industries"
-    },
-    {
-      "timestamp": "2026-08-27T13:16:55.922Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-08-27T13:17:21.646Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-08-27T13:17:34.269Z",
-      "action": "Page View",
-      "details": "/admin"
-    },
-    {
-      "timestamp": "2026-08-27T13:17:39.248Z",
-      "action": "Page View",
-      "details": "/admin"
-    },
-    {
-      "timestamp": "2026-08-27T13:19:21.830Z",
-      "action": "Page View",
-      "details": "/admin"
-    },
-    {
-      "timestamp": "2026-08-27T13:19:36.161Z",
-      "action": "Page View",
-      "details": "/admin/login"
-    },
-    {
-      "timestamp": "2026-08-27T13:20:02.467Z",
-      "action": "Page View",
-      "details": "/admin/analytics"
-    },
-    {
-      "timestamp": "2026-08-27T13:20:37.212Z",
-      "action": "Page View",
-      "details": "/admin/analytics"
-    },
-    {
-      "timestamp": "2026-08-27T13:20:44.688Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-08-27T13:20:50.506Z",
-      "action": "Page View",
-      "details": "/contact"
-    },
-    {
-      "timestamp": "2026-08-27T13:22:54.071Z",
-      "action": "Page View",
-      "details": "/admin/analytics"
-    },
-    {
-      "timestamp": "2026-08-27T13:23:50.470Z",
-      "action": "Page View",
-      "details": "/contact"
-    },
-    {
-      "timestamp": "2026-08-27T13:24:11.145Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-08-28T04:20:45.939Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-08-28T06:20:01.473Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-08-28T06:20:01.952Z",
-      "action": "Page View",
-      "details": "/contact"
-    },
-    {
-      "timestamp": "2026-08-28T06:43:50.502Z",
-      "action": "Consultation Request",
-      "details": "testing <testing@gmail.com> — Enterprise Web Applications"
-    },
-    {
-      "timestamp": "2026-08-28T06:43:56.151Z",
-      "action": "Event Trigger",
-      "details": "consultation_booked"
-    },
-    {
-      "timestamp": "2026-08-28T06:48:59.024Z",
-      "action": "Page View",
-      "details": "/contact"
-    },
-    {
-      "timestamp": "2026-08-28T06:49:17.577Z",
-      "action": "Consultation Request",
-      "details": "testing <testing@gmail.com> — Enterprise Web Applications"
-    },
-    {
-      "timestamp": "2026-08-28T06:49:21.889Z",
-      "action": "Event Trigger",
-      "details": "consultation_booked"
-    },
-    {
-      "timestamp": "2026-09-02T09:11:43.244Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-09-02T09:11:55.170Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-09-02T09:13:05.402Z",
-      "action": "Page View",
-      "details": "/about"
-    },
-    {
-      "timestamp": "2026-09-02T09:14:40.328Z",
-      "action": "Page View",
-      "details": "/services"
-    },
-    {
-      "timestamp": "2026-09-02T09:15:33.958Z",
-      "action": "Page View",
-      "details": "/about"
-    },
-    {
-      "timestamp": "2026-09-02T09:28:44.444Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-09-02T09:30:26.896Z",
-      "action": "Page View",
-      "details": "/about"
-    },
-    {
-      "timestamp": "2026-09-02T09:30:34.791Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-09-02T10:15:14.695Z",
-      "action": "Page View",
-      "details": "/about"
-    },
-    {
-      "timestamp": "2026-09-02T10:15:17.201Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-09-02T10:15:24.004Z",
-      "action": "Page View",
-      "details": "/contact"
-    },
-    {
-      "timestamp": "2026-09-02T10:21:07.077Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-09-02T11:47:06.444Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-09-02T11:47:13.352Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-04T11:57:24.480Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-04T11:57:25.423Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-04T11:57:51.384Z",
-      "action": "Page View",
-      "details": "/products"
-    },
-    {
-      "timestamp": "2026-12-04T12:02:19.194Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-04T12:02:20.277Z",
-      "action": "Page View",
-      "details": "/products"
-    },
-    {
-      "timestamp": "2026-12-04T12:03:05.395Z",
-      "action": "Page View",
-      "details": "/"
-    },
     {
       "timestamp": "2026-12-04T12:03:20.890Z",
       "action": "Page View",
@@ -494,6 +195,326 @@
       "timestamp": "2026-12-07T05:56:33.948Z",
       "action": "Page View",
       "details": "/products"
+    },
+    {
+      "timestamp": "2026-12-07T06:40:59.376Z",
+      "action": "Page View",
+      "details": "/products"
+    },
+    {
+      "timestamp": "2026-12-07T06:41:13.804Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-07T06:45:33.537Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-07T06:45:44.531Z",
+      "action": "Page View",
+      "details": "/about"
+    },
+    {
+      "timestamp": "2026-12-07T06:49:57.533Z",
+      "action": "Page View",
+      "details": "/products"
+    },
+    {
+      "timestamp": "2026-12-07T06:50:02.122Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-07T06:54:11.010Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-07T06:54:51.551Z",
+      "action": "Page View",
+      "details": "/products"
+    },
+    {
+      "timestamp": "2026-12-07T06:56:52.206Z",
+      "action": "Page View",
+      "details": "/products"
+    },
+    {
+      "timestamp": "2026-12-07T06:57:59.102Z",
+      "action": "Page View",
+      "details": "/products"
+    },
+    {
+      "timestamp": "2026-12-07T08:24:47.251Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-07T08:24:50.743Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-07T08:25:34.638Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-07T08:25:38.472Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-07T08:25:41.911Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-07T08:27:44.555Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-07T08:27:50.069Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-07T08:27:53.577Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-07T08:28:52.021Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-07T08:31:22.881Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-07T08:34:25.000Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-07T08:35:29.990Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-07T08:38:10.498Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-07T08:38:14.119Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-07T08:38:17.486Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-07T08:38:22.043Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-07T08:38:58.537Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-07T08:39:17.136Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-07T08:39:37.013Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-07T08:39:40.949Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-07T08:39:44.931Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-07T08:39:49.720Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-07T08:41:16.191Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-07T08:41:36.129Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-07T08:42:00.009Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-07T08:42:03.573Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-07T08:42:07.187Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-07T08:42:12.519Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-07T08:43:54.042Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-07T08:43:59.972Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-07T08:44:03.654Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-07T08:44:06.291Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-07T08:44:24.173Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-07T08:44:30.541Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-07T08:46:13.407Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-07T08:48:24.090Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-07T08:48:26.268Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-07T08:48:28.359Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-07T08:49:43.976Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-07T08:49:47.798Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-07T08:49:49.974Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-07T08:54:03.786Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-07T08:54:07.524Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-07T08:54:09.728Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-07T08:55:23.360Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-07T08:57:28.308Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-07T09:12:33.020Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-07T09:12:45.630Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-08T13:08:30.660Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-08T13:08:37.462Z",
+      "action": "Page View",
+      "details": "/products"
+    },
+    {
+      "timestamp": "2026-12-08T13:10:17.838Z",
+      "action": "Page View",
+      "details": "/products"
+    },
+    {
+      "timestamp": "2026-12-08T13:15:20.562Z",
+      "action": "Page View",
+      "details": "/products"
+    },
+    {
+      "timestamp": "2026-12-08T13:16:38.558Z",
+      "action": "Page View",
+      "details": "/products"
+    },
+    {
+      "timestamp": "2026-12-08T13:17:15.992Z",
+      "action": "Page View",
+      "details": "/products/warehouse-management"
     }
   ]
 }

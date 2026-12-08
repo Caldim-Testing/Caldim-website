@@ -83,7 +83,7 @@ export const INDUSTRY_SCENES: IndustryScene[] = [
       { label: "Tracking Sensor Uptime", value: "99.99%" },
       { label: "Logistics Labor Gain", value: "+40%" },
     ],
-    associatedProducts: ["CALTRACK", "Warehouse Management"],
+    associatedProducts: ["CALTRACK", "CAL Logistics"],
   },
   {
     id: "healthcare",
@@ -127,7 +127,7 @@ export const INDUSTRY_SCENES: IndustryScene[] = [
       { label: "Warehouse Picking Velocity", value: "+3x" },
       { label: "Forecast Model Accuracy", value: "94.8%" },
     ],
-    associatedProducts: ["CALBUY", "Warehouse Management"],
+    associatedProducts: ["CALBUY", "CAL Logistics"],
   },
   {
     id: "enterprise-corporate",
