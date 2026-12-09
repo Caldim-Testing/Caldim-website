@@ -750,35 +750,31 @@
   },
   {
     "id": "warehouse-management",
-    "name": "CAL Logistics",
-    "category": "3D Digital Twin Warehouse Execution, Logistics & Fleet ERP",
-    "tagline": "Unify 3D warehouse execution, inline transfers, dock operations, and fleet dispatch.",
-    "description": "CAL Logistics is an end-to-end warehouse execution and logistics platform combining an interactive 3D digital twin, multi-facility masters, inbound receiving with QC putaway, ATP inventory and handling units, inline transfers, dock and yard gate operations, and fleet dispatch with live GPS tracking.",
-    "contents": "CAL Logistics unifies facility configuration, SKU control, partner onboarding, inbound GRN and QC putaway, batch/lot/serial/handling-unit inventory, customer orders, within-warehouse and warehouse-to-warehouse inline transfers, operator picking task execution, packing and staging, dock/yard gate clearance, dispatch gate passes, AI route insights, freight spot bidding, and multi-tenant RBAC across fifteen integrated modules.",
+    "name": "CAL LOGISTICS",
+    "category": "3D Digital Twin WMS, Yard & Fleet Logistics Platform",
+    "tagline": "Unify 3D digital twin warehousing, inline transfers, dock operations, and fleet logistics.",
+    "description": "CAL LOGISTICS is an enterprise warehouse, yard, and fleet execution platform spanning 15 integrated operational modules. It connects interactive 3D digital twin visibility, multi-facility inbound receiving, QC putaway, ATP inventory, inline production transfers, dock and gate control, fleet dispatch, and spot freight bidding in one unified workspace.",
+    "contents": "CAL LOGISTICS unifies end-to-end warehouse and logistics execution across 15 core modules—combining an interactive 3D warehouse twin and Operator Pick Path Guider with multi-facility setup wizards, centralized SKU/storage-rule masters, partner KYC onboarding, gate-to-GRN receiving, QC quarantine/putaway, handling-unit and ATP inventory ledgers, customer sales orders, within-facility and warehouse-to-warehouse inline transfers, TSK-operator execution, packing/staging reconciliation, dock and yard gate passes, AI route fleet dispatch, freight marketplace bidding, and multi-tenant RBAC governance.",
     "color": "#14B8A6",
     "iconName": "Warehouse",
-    "videoTagline": "Watch Live 3D Digital Twin, Pick Path Guidance & End-to-End Logistics Execution",
-    "mediaTitle": "15-Module 3D Digital Twin WMS, Inline Transfer & Logistics Execution Suite",
-    "architectureHighlight": "Interactive 3D warehouse twin, transactional ATP & W2W inline stock reservations, TSK operator execution, dock/yard gate passes, and live GPS logistics tracking.",
-    "featuresHeading": "Important Modules & Explanations",
-    "featuresSubheading": "Explore the 15 operational modules powering 3D digital twin visibility, warehouse execution, inline transfers, dock clearance, and fleet logistics.",
+    "videoTagline": "Interactive 3D Digital Twin, Pick Path Guider & Multi-Facility WMS Execution",
+    "mediaTitle": "15-Module 3D Digital Twin WMS, Yard & Fleet Logistics Suite",
+    "architectureHighlight": "Multi-tenant RBAC logistics architecture with 3D spatial digital twin, ATP stock reservation, and live GPS fleet tracking.",
     "metrics": [
-      "Interactive 3D Digital Twin & Operator Pick Path Guider",
-      "Multi-Facility Masters, Inbound GRN & Putaway QC Holds",
-      "ATP Inventory, Handling Units & W2W Inline Transfers",
-      "Dock/Yard Gate Clearance, Fleet Dispatch & GPS Marketplace"
+      "Interactive 3D Digital Twin & Pick Path Guider",
+      "Inbound GRN, QC Putaway & ATP Inventory Ledger",
+      "Inline W2W Transfers, Picking Tasks & Packing",
+      "Dock & Yard Gate Passes, Fleet & Spot Marketplace"
     ],
     "unsplashUrl": "https://images.unsplash.com/photo-1553413077-190dd305871c?q=80&w=1920&auto=format&fit=crop",
     "videoUrl": "https://caldimproducts.com/Product%20Videos/WAREHOUSE%20MANAGEMENT.mp4",
     "capabilities": [
       "3D Digital Twin & Pick Path Guider",
-      "Multi-Facility & SKU Masters",
-      "Inbound GRN, Putaway & QC Holds",
-      "ATP Inventory & Handling Units",
-      "Inline Transfers & Task Execution",
-      "Packing, Staging & Dock/Yard Gate Ops",
-      "Fleet Dispatch, AI Routes & GPS Marketplace",
-      "RBAC, Multi-Tenant & Audit Logs"
+      "Multi-Facility, SKU & Partner Masters",
+      "Inbound Receiving, QC & Putaway",
+      "ATP Inventory, Orders & Inline Transfers",
+      "Picking, Packing, Dock & Yard Gates",
+      "Fleet Dispatch, Marketplace & RBAC"
     ],
     "features": [
       {
@@ -844,24 +840,81 @@
     ],
     "whyChoose": [
       {
-        "title": "3D Digital Twin & Pick Path Precision",
-        "desc": "Visualize zones, racks, bins, docks, and shortest operator pick paths live in an interactive 3D facility twin."
+        "title": "Live 3D Digital Twin & Pick Paths",
+        "desc": "Interactive 3D facility twin and Operator Pick Path Guider highlight blinking target bins and shortest picking paths."
       },
       {
-        "title": "Transactional Inventory & QC Control",
-        "desc": "Track ATP, reserved, allocated, QC hold, quarantine, batch/lot/serial stock, and handling units with a complete ledger."
+        "title": "Granular ATP & Quality Traceability",
+        "desc": "Tracks on-hand, ATP, reserved, allocated, QC hold, quarantine, and damaged stock per bin, batch, lot, and handling unit."
       },
       {
-        "title": "Seamless Inline & W2W Transfers",
-        "desc": "Automate within-facility production issues and warehouse-to-warehouse IN_TRANSIT transfers with reservation safety."
+        "title": "Inline & W2W Transfer Automation",
+        "desc": "Handles production material requests and warehouse-to-warehouse IN_TRANSIT transfers with transactional reservations and full audit trails."
       },
       {
-        "title": "Unified Dock, Gate & Fleet Dispatch",
-        "desc": "Connect dock scheduling, gate passes, AI route insights, and multi-role GPS freight tracking in one platform."
+        "title": "End-to-End Dock, Fleet & Marketplace",
+        "desc": "Unifies dock scheduling, gate passes, AI route insights, freight spot bidding, and multi-tenant RBAC in one platform."
       }
     ],
+    "workflow": {
+      "headline": "End-to-End 3D Warehouse & Logistics Execution",
+      "description": "CAL LOGISTICS orchestrates multi-facility setup, inbound quality control, inline/outbound fulfillment, and fleet marketplace delivery across 15 unified modules.",
+      "phases": [
+        {
+          "name": "Phase 1: Masters, Inbound & Quality Putaway",
+          "stages": [
+            {
+              "number": 1,
+              "name": "Facility, SKU & Partner Setup",
+              "action": "3D Studio & Masters",
+              "details": "Configure multi-facility bins, dock doors, 3D layout, SKU storage rules, UOM conversions, and partner KYC/GST mappings."
+            },
+            {
+              "number": 2,
+              "name": "Receiving, QC Inspection & Putaway",
+              "action": "Gate to GRN",
+              "details": "Assign docks at gate entry, run physical receiving and QC hold/quarantine checks, post GRNs, and direct stock to optimal bins."
+            }
+          ]
+        },
+        {
+          "name": "Phase 2: Inventory, Transfers & Task Execution",
+          "stages": [
+            {
+              "number": 3,
+              "name": "ATP Inventory, Orders & Inline Transfers",
+              "action": "Reserve & Allocate",
+              "details": "Manage handling units, Customer Sales Orders, and Within-Facility or W2W Inline Order Transfers with live stock checks."
+            },
+            {
+              "number": 4,
+              "name": "3D Pick Path Execution & Packing",
+              "action": "TSK Scan & Stage",
+              "details": "Guide operators via 3D blinking bin targets, execute TSK-... picking tasks, and reconcile packing work orders at staging bays."
+            }
+          ]
+        },
+        {
+          "name": "Phase 3: Dock, Fleet Dispatch & Governance",
+          "stages": [
+            {
+              "number": 5,
+              "name": "Dock Gate Passes, Fleet & Spot Bidding",
+              "action": "Dispatch & GPS",
+              "details": "Issue Dispatch Gate Passes, manage yard queues, optimize AI routes, and run Shipper/Transporter/Driver freight spot bidding."
+            },
+            {
+              "number": 6,
+              "name": "Multi-Tenant RBAC & Audit Logs",
+              "action": "Platform Governance",
+              "details": "Enforce role-based permissions, company isolation, and immutable operational audit trails across every facility."
+            }
+          ]
+        }
+      ]
+    },
     "theme": "dark",
-    "shortCategory": "WMS, 3D Twin & Logistics",
+    "shortCategory": "3D WMS & Logistics",
     "portfolioGroup": "operations"
   },
   {
@@ -1606,13 +1659,13 @@
   },
   {
     "id": "calprojects",
-    "name": "CALProjects",
+    "name": "CAL Projects",
     "category": "Industrial & Automotive Program Management, Analytics & Governance Platform",
     "shortCategory": "Program Governance & AI",
     "portfolioGroup": "operations",
     "tagline": "Unify industrial and automotive programs from scheduling to delivery.",
-    "description": "CALProjects is an industrial and automotive program management platform built to unify engineering, quality, procurement, finance, and leadership. It connects project scheduling, stage-gate reviews, quality tracking, financial control, reporting, and AI-powered risk intelligence in one workspace.",
-    "contents": "CALProjects replaces fragmented spreadsheets, siloed status emails, and manual reporting cycles with a unified FastAPI and React/Vite program governance workspace. Across 18 integrated functional modules and a 7-role RBAC hierarchy, it orchestrates CFT allocations, dual-sided working-day CPM milestone scheduling, Capex/Revenue budgets with procurement risk modeling, dynamic SQL spreadsheet datasets, OAuth meeting scheduling with Whisper/GPT-4o-mini MOM capture, 3-tier overdue issue escalations, DV/PV/PPAP quality tracking, customer 8D sentiment workflows, predictive AI/ML risk scoring, real-time WebSockets, and MCP tool exposure.",
+    "description": "CAL Projects is an industrial and automotive program management platform built to unify engineering, quality, procurement, finance, and leadership. It connects project scheduling, stage-gate reviews, quality tracking, financial control, reporting, and AI-powered risk intelligence in one workspace.",
+    "contents": "CAL Projects replaces fragmented spreadsheets, siloed status emails, and manual reporting cycles with a unified FastAPI and React/Vite program governance workspace. Across 18 integrated functional modules and a 7-role RBAC hierarchy, it orchestrates CFT allocations, dual-sided working-day CPM milestone scheduling, Capex/Revenue budgets with procurement risk modeling, dynamic SQL spreadsheet datasets, OAuth meeting scheduling with Whisper/GPT-4o-mini MOM capture, 3-tier overdue issue escalations, DV/PV/PPAP quality tracking, customer 8D sentiment workflows, predictive AI/ML risk scoring, real-time WebSockets, and MCP tool exposure.",
     "color": "#2563EB",
     "iconName": "FolderKanban",
     "videoTagline": "Enterprise Program Control, Quality Gateways & Predictive Risk Intelligence",
@@ -1680,7 +1733,7 @@
     ],
     "workflow": {
       "headline": "End-to-End Operational Program Workflow",
-      "description": "CALProjects orchestrates program delivery across six sequential operational stages from onboarding and scheduling through AI governance and board reporting.",
+      "description": "CAL Projects orchestrates program delivery across six sequential operational stages from onboarding and scheduling through AI governance and board reporting.",
       "phases": [
         {
           "name": "Phase 1: Foundation & Scheduling",

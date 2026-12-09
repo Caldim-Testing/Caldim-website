@@ -261,10 +261,10 @@ export const AGENTS: AgentRecord[] = [
   {
     id: "warehouse",
     code: "08",
-    title: "CAL Logistics",
+    title: "CAL LOGISTICS",
     subtitle: "LOGISTICS AGENT",
     productId: "warehouse-management",
-    productName: "CAL Logistics",
+    productName: "CAL LOGISTICS",
     category: "scm",
     categoryLabel: "Operations & SCM",
     action: "Start Inventory Check",

@@ -824,7 +824,7 @@ export const PLATFORM_MODULES: PlatformModule[] = [
     name: "Model Context Protocol (MCP) Server & External AI Tool Gateway",
     category: "Security & Platform",
     purpose:
-      "Exposes CALProjects Google Workspace meeting tools over standardized HTTP REST endpoints and a stdio FastMCP server governed by per-user, per-tool permission policies.",
+      "Exposes CAL Projects Google Workspace meeting tools over standardized HTTP REST endpoints and a stdio FastMCP server governed by per-user, per-tool permission policies.",
     domainEntities: ["user_integrations"],
     workspaceComponents: ["Connectors tool permission toggles"],
     functionalities: [

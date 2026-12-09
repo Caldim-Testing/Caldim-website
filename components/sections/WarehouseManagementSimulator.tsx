@@ -22,7 +22,7 @@ const initialProjects: WorkflowProject[] = [
     employee: "UNIT-E992: V8 Diesel Engine",
     status: null,
     currentStage: 0,
-    logs: ["System: CAL Logistics system active. Awaiting unit scan."]
+    logs: ["System: CAL LOGISTICS system active. Awaiting unit scan."]
   }
 ];
 
@@ -108,7 +108,7 @@ export const WarehouseManagementSimulator: React.FC = () => {
     <div className="p-6 md:p-8 bg-slate-50 h-full overflow-y-auto">
       <div className="text-center mb-8 max-w-2xl mx-auto">
         <h2 className="text-2xl font-900 text-slate-900 mb-1">
-          See CAL Logistics in Action
+          See CAL LOGISTICS in Action
         </h2>
         <p className="text-xs text-slate-500 font-600">
           Click through the steps to see the Engine Packing to Dispatch workflow.

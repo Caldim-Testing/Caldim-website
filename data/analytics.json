@@ -1,81 +1,21 @@
 {
   "pageViews": {
-    "/": 90,
+    "/": 92,
     "/about": 16,
     "/services": 4,
-    "/products": 23,
+    "/products": 31,
     "/contact": 9,
     "/products/caltims": 2,
     "/industries": 4,
     "/admin": 3,
     "/admin/login": 1,
     "/admin/analytics": 3,
-    "/products/warehouse-management": 1
+    "/products/warehouse-management": 3
   },
   "events": {
     "consultation_booked": 4
   },
   "logs": [
-    {
-      "timestamp": "2026-12-04T12:03:20.890Z",
-      "action": "Page View",
-      "details": "/products"
-    },
-    {
-      "timestamp": "2026-12-04T12:03:25.917Z",
-      "action": "Page View",
-      "details": "/products"
-    },
-    {
-      "timestamp": "2026-12-04T12:03:41.324Z",
-      "action": "Page View",
-      "details": "/products"
-    },
-    {
-      "timestamp": "2026-12-04T12:03:51.791Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-04T12:08:49.432Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-04T12:16:19.092Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-07T04:57:19.157Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-07T04:58:53.098Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-07T05:01:10.950Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-07T05:01:29.253Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-07T05:02:44.510Z",
-      "action": "Page View",
-      "details": "/about"
-    },
-    {
-      "timestamp": "2026-12-07T05:04:39.537Z",
-      "action": "Page View",
-      "details": "/about"
-    },
     {
       "timestamp": "2026-12-07T05:10:08.524Z",
       "action": "Page View",
@@ -515,6 +455,66 @@
       "timestamp": "2026-12-08T13:17:15.992Z",
       "action": "Page View",
       "details": "/products/warehouse-management"
+    },
+    {
+      "timestamp": "2026-12-08T13:19:35.103Z",
+      "action": "Page View",
+      "details": "/products/warehouse-management"
+    },
+    {
+      "timestamp": "2026-12-08T13:19:38.251Z",
+      "action": "Page View",
+      "details": "/products"
+    },
+    {
+      "timestamp": "2026-12-09T03:53:39.076Z",
+      "action": "Page View",
+      "details": "/products"
+    },
+    {
+      "timestamp": "2026-12-09T03:54:27.935Z",
+      "action": "Page View",
+      "details": "/products"
+    },
+    {
+      "timestamp": "2026-12-09T04:03:50.478Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-09T04:03:58.032Z",
+      "action": "Page View",
+      "details": "/products"
+    },
+    {
+      "timestamp": "2026-12-09T04:10:41.598Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-09T04:10:55.569Z",
+      "action": "Page View",
+      "details": "/products"
+    },
+    {
+      "timestamp": "2026-12-09T04:11:20.810Z",
+      "action": "Page View",
+      "details": "/products/warehouse-management"
+    },
+    {
+      "timestamp": "2026-12-09T04:11:23.444Z",
+      "action": "Page View",
+      "details": "/products"
+    },
+    {
+      "timestamp": "2026-12-09T04:13:35.609Z",
+      "action": "Page View",
+      "details": "/products"
+    },
+    {
+      "timestamp": "2026-12-09T04:15:59.537Z",
+      "action": "Page View",
+      "details": "/products"
     }
   ]
 }

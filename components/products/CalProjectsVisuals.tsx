@@ -51,7 +51,7 @@ export const HeroSystemTopologyCard: React.FC = () => {
         <div className="flex items-center gap-2">
           <span className="w-2 h-2 rounded-full bg-[#2563EB]" aria-hidden="true" />
           <span className="font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-[#27313A]">
-            CALProjects · Relational Anchor Map
+            CAL Projects · Relational Anchor Map
           </span>
         </div>
         <span className="px-2 py-0.5 rounded bg-[#EDF4FF] border border-[#DCEAFF] font-mono text-[10px] font-bold text-[#2563EB]">

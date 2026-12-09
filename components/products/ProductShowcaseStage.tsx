@@ -2,7 +2,7 @@
 
 import React, { useRef } from "react";
 import { motion, useReducedMotion } from "framer-motion";
-import { CheckCircle2, Activity } from "lucide-react";
+import { CheckCircle2 } from "lucide-react";
 import { ButterflyBoundary } from "@/components/shared/ButterflyBoundary";
 import { Button } from "@/components/ui/Button";
 import { CaldimVideoPlayer } from "@/components/products/CaldimVideoPlayer";
@@ -304,16 +304,6 @@ export const ProductShowcaseStage: React.FC<ProductShowcaseStageProps> = ({
                     aria-label={`Explore ${product.name}`}
                   >
                     <span>Explore {product.name}</span>
-                  </Button>
-
-                  <Button
-                    href="#specification-matrix"
-                    variant={isDark ? "outline-dark" : "secondary"}
-                    size="sm"
-                    aria-label="Compare specifications"
-                  >
-                    <Activity size={13} className="mr-1.5" />
-                    <span>Compare Spec</span>
                   </Button>
                 </motion.div>
 

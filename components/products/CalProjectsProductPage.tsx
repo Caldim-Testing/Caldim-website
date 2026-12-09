@@ -95,7 +95,7 @@ export const CalProjectsProductPage: React.FC = () => {
                 yOffset={10}
                 className="font-mono text-xs font-bold uppercase tracking-[0.2em] text-[#56616D] mb-2"
               >
-                CALProjects
+                CAL Projects
               </StaggerText>
 
               <MaskedHeading
@@ -115,7 +115,7 @@ export const CalProjectsProductPage: React.FC = () => {
                 delay={0.12}
                 className="font-sans text-base sm:text-[17px] text-[#56616D] leading-[1.65] font-normal max-w-2xl mb-6"
               >
-                Built to replace fragmented spreadsheets, siloed status emails, and manual reporting cycles, CALProjects unifies end-to-end program delivery across engineering, manufacturing, quality, procurement, finance, and executive leadership—orchestrating CPM scheduling, 5-stage automotive gateways, Capex/Revenue budgets, dynamic SQL tracker ingestion, AI MOM capture, automated escalation, DV/PV/PPAP quality tracking, 8D complaints, and predictive risk scoring.
+                Built to replace fragmented spreadsheets, siloed status emails, and manual reporting cycles, CAL Projects unifies end-to-end program delivery across engineering, manufacturing, quality, procurement, finance, and executive leadership—orchestrating CPM scheduling, 5-stage automotive gateways, Capex/Revenue budgets, dynamic SQL tracker ingestion, AI MOM capture, automated escalation, DV/PV/PPAP quality tracking, 8D complaints, and predictive risk scoring.
               </StaggerText>
 
               {/* Core Documented Highlights */}
@@ -145,7 +145,7 @@ export const CalProjectsProductPage: React.FC = () => {
                     variant="primary"
                     size="lg"
                     icon="arrow"
-                    aria-label="Request a CALProjects Demo"
+                    aria-label="Request a CAL Projects Demo"
                   >
                     Request a Demo
                   </Button>
@@ -154,7 +154,7 @@ export const CalProjectsProductPage: React.FC = () => {
                     variant="secondary"
                     size="lg"
                     icon="arrow-down"
-                    aria-label="Explore All 18 CALProjects Modules"
+                    aria-label="Explore All 18 CAL Projects Modules"
                   >
                     Explore 18 Modules
                   </Button>
@@ -189,7 +189,7 @@ export const CalProjectsProductPage: React.FC = () => {
 
           {/* Section Jump Navigation */}
           <nav
-            aria-label="CALProjects page sections"
+            aria-label="CAL Projects page sections"
             className="mt-10 pt-5 border-t border-[#D9E2EE] flex flex-wrap items-center gap-2 text-xs font-mono"
           >
             {SECTION_NAV_LINKS.map((item) => (
@@ -325,7 +325,7 @@ export const CalProjectsProductPage: React.FC = () => {
               </MaskedHeading>
             </div>
             <StaggerText className="font-sans text-sm sm:text-base text-[#56616D] leading-relaxed max-w-lg font-normal">
-              Filter by operational domain or inspect any individual module below—preserving every backend router service, relational store, and workspace responsibility documented in CALProjects.
+              Filter by operational domain or inspect any individual module below—preserving every backend router service, relational store, and workspace responsibility documented in CAL Projects.
             </StaggerText>
           </div>
 
@@ -602,7 +602,7 @@ export const CalProjectsProductPage: React.FC = () => {
           >
             <div className="container-narrow text-center relative z-10">
               <SectionEyebrow className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#DCEAFF] font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-[#2563EB] mb-5 shadow-2xs">
-                <span>CALProjects · ENTERPRISE PROGRAM GOVERNANCE</span>
+                <span>CAL Projects · ENTERPRISE PROGRAM GOVERNANCE</span>
               </SectionEyebrow>
 
               <MaskedHeading
@@ -617,7 +617,7 @@ export const CalProjectsProductPage: React.FC = () => {
                 delay={CALDIM_TEXT_TIMING.body.delay}
                 className="font-sans text-base sm:text-lg text-[#56616D] font-normal leading-relaxed max-w-2xl mx-auto mb-8"
               >
-                Schedule a technical walkthrough with our engineering team to review CALProjects&apos; 18 integrated modules, RBAC architecture, CPM scheduling, gateway quality governance, and analytics capabilities.
+                Schedule a technical walkthrough with our engineering team to review CAL Projects&apos; 18 integrated modules, RBAC architecture, CPM scheduling, gateway quality governance, and analytics capabilities.
               </StaggerText>
 
               <FadeUp delay={0.2}>
@@ -627,9 +627,9 @@ export const CalProjectsProductPage: React.FC = () => {
                     variant="primary"
                     size="lg"
                     icon="arrow"
-                    aria-label="Request a CALProjects Demo"
+                    aria-label="Request a CAL Projects Demo"
                   >
-                    Request a CALProjects Demo
+                    Request a CAL Projects Demo
                   </Button>
                   <Button
                     href="/products"
