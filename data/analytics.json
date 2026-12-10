@@ -1,361 +1,33 @@
 {
   "pageViews": {
-    "/": 92,
+    "/": 96,
     "/about": 16,
     "/services": 4,
-    "/products": 31,
+    "/products": 53,
     "/contact": 9,
-    "/products/caltims": 2,
+    "/products/caltims": 4,
     "/industries": 4,
     "/admin": 3,
     "/admin/login": 1,
     "/admin/analytics": 3,
-    "/products/warehouse-management": 3
+    "/products/warehouse-management": 6,
+    "/products/calsteel": 3,
+    "/products/calprojects": 11,
+    "/products/interior-management": 4,
+    "/products/calcart": 3,
+    "/products/calrims": 2,
+    "/products/calems": 2,
+    "/products/calbuy": 2,
+    "/products/asset-management": 2,
+    "/products/calmisc": 2,
+    "/products/project-management": 2,
+    "/products/ai-beauty": 2,
+    "/products/caltrack": 2
   },
   "events": {
     "consultation_booked": 4
   },
   "logs": [
-    {
-      "timestamp": "2026-12-07T05:10:08.524Z",
-      "action": "Page View",
-      "details": "/about"
-    },
-    {
-      "timestamp": "2026-12-07T05:12:11.166Z",
-      "action": "Page View",
-      "details": "/about"
-    },
-    {
-      "timestamp": "2026-12-07T05:12:14.208Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-07T05:12:32.285Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-07T05:13:36.811Z",
-      "action": "Page View",
-      "details": "/about"
-    },
-    {
-      "timestamp": "2026-12-07T05:13:43.337Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-07T05:13:46.995Z",
-      "action": "Page View",
-      "details": "/products"
-    },
-    {
-      "timestamp": "2026-12-07T05:14:26.153Z",
-      "action": "Page View",
-      "details": "/products"
-    },
-    {
-      "timestamp": "2026-12-07T05:14:48.137Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-07T05:20:21.008Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-07T05:20:45.303Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-07T05:20:53.461Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-07T05:22:14.566Z",
-      "action": "Page View",
-      "details": "/about"
-    },
-    {
-      "timestamp": "2026-12-07T05:22:37.225Z",
-      "action": "Page View",
-      "details": "/products"
-    },
-    {
-      "timestamp": "2026-12-07T05:41:35.964Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-07T05:41:42.662Z",
-      "action": "Page View",
-      "details": "/products"
-    },
-    {
-      "timestamp": "2026-12-07T05:42:12.298Z",
-      "action": "Page View",
-      "details": "/services"
-    },
-    {
-      "timestamp": "2026-12-07T05:42:18.750Z",
-      "action": "Page View",
-      "details": "/industries"
-    },
-    {
-      "timestamp": "2026-12-07T05:45:10.880Z",
-      "action": "Page View",
-      "details": "/about"
-    },
-    {
-      "timestamp": "2026-12-07T05:45:40.630Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-07T05:45:56.870Z",
-      "action": "Page View",
-      "details": "/products"
-    },
-    {
-      "timestamp": "2026-12-07T05:48:46.711Z",
-      "action": "Page View",
-      "details": "/products"
-    },
-    {
-      "timestamp": "2026-12-07T05:50:13.652Z",
-      "action": "Page View",
-      "details": "/products"
-    },
-    {
-      "timestamp": "2026-12-07T05:56:33.948Z",
-      "action": "Page View",
-      "details": "/products"
-    },
-    {
-      "timestamp": "2026-12-07T06:40:59.376Z",
-      "action": "Page View",
-      "details": "/products"
-    },
-    {
-      "timestamp": "2026-12-07T06:41:13.804Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-07T06:45:33.537Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-07T06:45:44.531Z",
-      "action": "Page View",
-      "details": "/about"
-    },
-    {
-      "timestamp": "2026-12-07T06:49:57.533Z",
-      "action": "Page View",
-      "details": "/products"
-    },
-    {
-      "timestamp": "2026-12-07T06:50:02.122Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-07T06:54:11.010Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-07T06:54:51.551Z",
-      "action": "Page View",
-      "details": "/products"
-    },
-    {
-      "timestamp": "2026-12-07T06:56:52.206Z",
-      "action": "Page View",
-      "details": "/products"
-    },
-    {
-      "timestamp": "2026-12-07T06:57:59.102Z",
-      "action": "Page View",
-      "details": "/products"
-    },
-    {
-      "timestamp": "2026-12-07T08:24:47.251Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-07T08:24:50.743Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-07T08:25:34.638Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-07T08:25:38.472Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-07T08:25:41.911Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-07T08:27:44.555Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-07T08:27:50.069Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-07T08:27:53.577Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-07T08:28:52.021Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-07T08:31:22.881Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-07T08:34:25.000Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-07T08:35:29.990Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-07T08:38:10.498Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-07T08:38:14.119Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-07T08:38:17.486Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-07T08:38:22.043Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-07T08:38:58.537Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-07T08:39:17.136Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-07T08:39:37.013Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-07T08:39:40.949Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-07T08:39:44.931Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-07T08:39:49.720Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-07T08:41:16.191Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-07T08:41:36.129Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-07T08:42:00.009Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-07T08:42:03.573Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-07T08:42:07.187Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-07T08:42:12.519Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-07T08:43:54.042Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-07T08:43:59.972Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-07T08:44:03.654Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-07T08:44:06.291Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-07T08:44:24.173Z",
-      "action": "Page View",
-      "details": "/"
-    },
-    {
-      "timestamp": "2026-12-07T08:44:30.541Z",
-      "action": "Page View",
-      "details": "/"
-    },
     {
       "timestamp": "2026-12-07T08:46:13.407Z",
       "action": "Page View",
@@ -513,6 +185,346 @@
     },
     {
       "timestamp": "2026-12-09T04:15:59.537Z",
+      "action": "Page View",
+      "details": "/products"
+    },
+    {
+      "timestamp": "2026-12-09T04:17:55.080Z",
+      "action": "Page View",
+      "details": "/products"
+    },
+    {
+      "timestamp": "2026-12-09T04:18:02.381Z",
+      "action": "Page View",
+      "details": "/products/warehouse-management"
+    },
+    {
+      "timestamp": "2026-12-09T04:18:14.280Z",
+      "action": "Page View",
+      "details": "/products"
+    },
+    {
+      "timestamp": "2026-12-09T04:18:17.791Z",
+      "action": "Page View",
+      "details": "/products/calsteel"
+    },
+    {
+      "timestamp": "2026-12-09T04:18:53.943Z",
+      "action": "Page View",
+      "details": "/products"
+    },
+    {
+      "timestamp": "2026-12-09T04:22:32.354Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-09T04:22:36.064Z",
+      "action": "Page View",
+      "details": "/products"
+    },
+    {
+      "timestamp": "2026-12-09T04:27:26.936Z",
+      "action": "Page View",
+      "details": "/products/calprojects"
+    },
+    {
+      "timestamp": "2026-12-09T04:27:41.359Z",
+      "action": "Page View",
+      "details": "/products"
+    },
+    {
+      "timestamp": "2026-12-09T04:29:47.805Z",
+      "action": "Page View",
+      "details": "/products/calprojects"
+    },
+    {
+      "timestamp": "2026-12-09T04:29:50.145Z",
+      "action": "Page View",
+      "details": "/products"
+    },
+    {
+      "timestamp": "2026-12-09T04:30:54.361Z",
+      "action": "Page View",
+      "details": "/products"
+    },
+    {
+      "timestamp": "2026-12-09T04:31:09.058Z",
+      "action": "Page View",
+      "details": "/products/calprojects"
+    },
+    {
+      "timestamp": "2026-12-09T04:31:11.785Z",
+      "action": "Page View",
+      "details": "/products"
+    },
+    {
+      "timestamp": "2026-12-09T04:32:02.735Z",
+      "action": "Page View",
+      "details": "/products/calprojects"
+    },
+    {
+      "timestamp": "2026-12-09T04:32:05.508Z",
+      "action": "Page View",
+      "details": "/products"
+    },
+    {
+      "timestamp": "2026-12-09T04:32:46.126Z",
+      "action": "Page View",
+      "details": "/products/calprojects"
+    },
+    {
+      "timestamp": "2026-12-09T04:32:48.548Z",
+      "action": "Page View",
+      "details": "/products"
+    },
+    {
+      "timestamp": "2026-12-09T04:34:02.981Z",
+      "action": "Page View",
+      "details": "/products/calprojects"
+    },
+    {
+      "timestamp": "2026-12-09T04:34:05.537Z",
+      "action": "Page View",
+      "details": "/products"
+    },
+    {
+      "timestamp": "2026-12-09T04:34:46.934Z",
+      "action": "Page View",
+      "details": "/products/calprojects"
+    },
+    {
+      "timestamp": "2026-12-09T04:34:48.903Z",
+      "action": "Page View",
+      "details": "/products"
+    },
+    {
+      "timestamp": "2026-12-09T04:36:14.017Z",
+      "action": "Page View",
+      "details": "/products/calprojects"
+    },
+    {
+      "timestamp": "2026-12-09T04:36:16.742Z",
+      "action": "Page View",
+      "details": "/products"
+    },
+    {
+      "timestamp": "2026-12-09T04:39:21.146Z",
+      "action": "Page View",
+      "details": "/products/calprojects"
+    },
+    {
+      "timestamp": "2026-12-09T04:39:23.695Z",
+      "action": "Page View",
+      "details": "/products"
+    },
+    {
+      "timestamp": "2026-12-10T03:31:12.562Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-10T03:31:18.309Z",
+      "action": "Page View",
+      "details": "/products"
+    },
+    {
+      "timestamp": "2026-12-10T03:39:16.635Z",
+      "action": "Page View",
+      "details": "/products"
+    },
+    {
+      "timestamp": "2026-12-10T03:40:45.046Z",
+      "action": "Page View",
+      "details": "/products/interior-management"
+    },
+    {
+      "timestamp": "2026-12-10T03:44:04.195Z",
+      "action": "Page View",
+      "details": "/products/calcart"
+    },
+    {
+      "timestamp": "2026-12-10T03:44:52.583Z",
+      "action": "Page View",
+      "details": "/products/calsteel"
+    },
+    {
+      "timestamp": "2026-12-10T03:44:54.686Z",
+      "action": "Page View",
+      "details": "/products/calrims"
+    },
+    {
+      "timestamp": "2026-12-10T03:44:56.302Z",
+      "action": "Page View",
+      "details": "/products/caltims"
+    },
+    {
+      "timestamp": "2026-12-10T03:44:57.584Z",
+      "action": "Page View",
+      "details": "/products/calems"
+    },
+    {
+      "timestamp": "2026-12-10T03:44:58.798Z",
+      "action": "Page View",
+      "details": "/products/calbuy"
+    },
+    {
+      "timestamp": "2026-12-10T03:45:00.452Z",
+      "action": "Page View",
+      "details": "/products/warehouse-management"
+    },
+    {
+      "timestamp": "2026-12-10T03:45:02.112Z",
+      "action": "Page View",
+      "details": "/products/asset-management"
+    },
+    {
+      "timestamp": "2026-12-10T03:45:03.766Z",
+      "action": "Page View",
+      "details": "/products/calmisc"
+    },
+    {
+      "timestamp": "2026-12-10T03:45:05.022Z",
+      "action": "Page View",
+      "details": "/products/calcart"
+    },
+    {
+      "timestamp": "2026-12-10T03:45:06.883Z",
+      "action": "Page View",
+      "details": "/products/project-management"
+    },
+    {
+      "timestamp": "2026-12-10T03:45:07.913Z",
+      "action": "Page View",
+      "details": "/products/ai-beauty"
+    },
+    {
+      "timestamp": "2026-12-10T03:45:09.450Z",
+      "action": "Page View",
+      "details": "/products/caltrack"
+    },
+    {
+      "timestamp": "2026-12-10T03:45:11.166Z",
+      "action": "Page View",
+      "details": "/products/calprojects"
+    },
+    {
+      "timestamp": "2026-12-10T03:45:12.690Z",
+      "action": "Page View",
+      "details": "/products/interior-management"
+    },
+    {
+      "timestamp": "2026-12-10T03:47:28.039Z",
+      "action": "Page View",
+      "details": "/products"
+    },
+    {
+      "timestamp": "2026-12-10T03:48:19.462Z",
+      "action": "Page View",
+      "details": "/products/interior-management"
+    },
+    {
+      "timestamp": "2026-12-10T03:48:39.835Z",
+      "action": "Page View",
+      "details": "/products/calsteel"
+    },
+    {
+      "timestamp": "2026-12-10T03:48:41.722Z",
+      "action": "Page View",
+      "details": "/products/calrims"
+    },
+    {
+      "timestamp": "2026-12-10T03:48:42.786Z",
+      "action": "Page View",
+      "details": "/products/caltims"
+    },
+    {
+      "timestamp": "2026-12-10T03:48:44.025Z",
+      "action": "Page View",
+      "details": "/products/calems"
+    },
+    {
+      "timestamp": "2026-12-10T03:48:45.315Z",
+      "action": "Page View",
+      "details": "/products/calbuy"
+    },
+    {
+      "timestamp": "2026-12-10T03:48:46.913Z",
+      "action": "Page View",
+      "details": "/products/warehouse-management"
+    },
+    {
+      "timestamp": "2026-12-10T03:48:48.309Z",
+      "action": "Page View",
+      "details": "/products/asset-management"
+    },
+    {
+      "timestamp": "2026-12-10T03:48:49.610Z",
+      "action": "Page View",
+      "details": "/products/calmisc"
+    },
+    {
+      "timestamp": "2026-12-10T03:48:50.708Z",
+      "action": "Page View",
+      "details": "/products/calcart"
+    },
+    {
+      "timestamp": "2026-12-10T03:48:52.142Z",
+      "action": "Page View",
+      "details": "/products/project-management"
+    },
+    {
+      "timestamp": "2026-12-10T03:48:54.081Z",
+      "action": "Page View",
+      "details": "/products/ai-beauty"
+    },
+    {
+      "timestamp": "2026-12-10T03:48:55.079Z",
+      "action": "Page View",
+      "details": "/products/caltrack"
+    },
+    {
+      "timestamp": "2026-12-10T03:48:56.242Z",
+      "action": "Page View",
+      "details": "/products/calprojects"
+    },
+    {
+      "timestamp": "2026-12-10T03:48:57.496Z",
+      "action": "Page View",
+      "details": "/products/interior-management"
+    },
+    {
+      "timestamp": "2026-12-10T03:52:52.852Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-10T03:52:58.373Z",
+      "action": "Page View",
+      "details": "/products"
+    },
+    {
+      "timestamp": "2026-12-10T03:54:14.607Z",
+      "action": "Page View",
+      "details": "/products"
+    },
+    {
+      "timestamp": "2026-12-10T03:55:09.941Z",
+      "action": "Page View",
+      "details": "/"
+    },
+    {
+      "timestamp": "2026-12-10T03:55:18.048Z",
+      "action": "Page View",
+      "details": "/products"
+    },
+    {
+      "timestamp": "2026-12-10T03:55:56.254Z",
+      "action": "Page View",
+      "details": "/products"
+    },
+    {
+      "timestamp": "2026-12-10T04:04:09.028Z",
       "action": "Page View",
       "details": "/products"
     }

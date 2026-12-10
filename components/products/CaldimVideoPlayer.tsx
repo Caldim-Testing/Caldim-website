@@ -97,6 +97,8 @@ export const CaldimVideoPlayer: React.FC<CaldimVideoPlayerProps> = ({
   const hasVideoSource = sources.length > 0;
 
   const [isNearby, setIsNearby] = useState<boolean>(priorityPoster);
+  const [shouldLoadSources, setShouldLoadSources] = useState<boolean>(priorityPoster);
+  const loadedSourceKeyRef = useRef<number>(-1);
   const [isVideoReady, setIsVideoReady] = useState<boolean>(false);
   const [isPlaying, setIsPlaying] = useState<boolean>(false);
   const [isBuffering, setIsBuffering] = useState<boolean>(false);
@@ -167,20 +169,61 @@ export const CaldimVideoPlayer: React.FC<CaldimVideoPlayerProps> = ({
     return () => window.cancelAnimationFrame(raf);
   }, [hasVideoSource, sourceKey]);
 
-  // Intersection observer for viewport proximity preloading & muted autoplay
+  // Intersection observers:
+  // 1) Immediate viewport proximity (300px) controls muted autoplay & pause.
+  // 2) Extended window (1200px) mounts <source> elements and aborts far-off streams
+  //    so scrolling past 10+ multi-hundred-MB videos does not starve lower stages.
   useEffect(() => {
     const el = containerRef.current;
     if (!el || !hasVideoSource) return;
 
-    const observer = new IntersectionObserver(
+    const playbackObserver = new IntersectionObserver(
       ([entry]) => {
         setIsNearby(entry.isIntersecting);
+        if (entry.isIntersecting) {
+          setShouldLoadSources(true);
+        }
       },
       { rootMargin: "300px 0px 300px 0px", threshold: 0.05 }
     );
-    observer.observe(el);
-    return () => observer.disconnect();
-  }, [hasVideoSource]);
+
+    const preloadObserver = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setShouldLoadSources(true);
+        } else if (!priorityPoster && !isFullscreen && !isPipActive) {
+          setShouldLoadSources(false);
+          setIsVideoReady(false);
+          setIsPlaying(false);
+        }
+      },
+      { rootMargin: "1200px 0px 1200px 0px", threshold: 0 }
+    );
+
+    playbackObserver.observe(el);
+    preloadObserver.observe(el);
+    return () => {
+      playbackObserver.disconnect();
+      preloadObserver.disconnect();
+    };
+  }, [hasVideoSource, priorityPoster, isFullscreen, isPipActive]);
+
+  // Trigger HTML5 media selection whenever deferred <source> elements mount/unmount or sourceKey resets
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!video || !hasVideoSource || videoError) return;
+    if (shouldLoadSources) {
+      if (loadedSourceKeyRef.current !== sourceKey || !video.currentSrc) {
+        loadedSourceKeyRef.current = sourceKey;
+        failedSourcesCountRef.current = 0;
+        video.load();
+      }
+    } else if (loadedSourceKeyRef.current !== -1 || video.currentSrc) {
+      loadedSourceKeyRef.current = -1;
+      video.pause();
+      video.load();
+    }
+  }, [shouldLoadSources, hasVideoSource, videoError, sourceKey]);
 
   useEffect(() => {
     const video = videoRef.current;
@@ -552,7 +595,7 @@ export const CaldimVideoPlayer: React.FC<CaldimVideoPlayerProps> = ({
           muted={isMuted}
           playsInline
           loop
-          preload={isNearby ? "metadata" : "none"}
+          preload={shouldLoadSources ? "metadata" : "none"}
           onLoadedMetadata={(e) => {
             const vid = e.currentTarget;
             if (Number.isFinite(vid.duration)) setDuration(vid.duration);
@@ -593,7 +636,7 @@ export const CaldimVideoPlayer: React.FC<CaldimVideoPlayerProps> = ({
             isVideoReady ? "opacity-100" : "opacity-0"
           }`}
         >
-          {isNearby &&
+          {shouldLoadSources &&
             sources.map((src) => (
               <source
                 key={src}
