@@ -7,7 +7,6 @@ import { WorkingFlowProcess } from "@/components/sections/WorkingFlowProcess";
 import { TechnologyStack } from "@/components/sections/TechnologyStack";
 import { OurWork } from "@/components/sections/OurWork";
 import { LetsGetInTouch } from "@/components/sections/LetsGetInTouch";
-import { EventAnnouncementDialog } from "@/components/shared/EventAnnouncementDialog";
 
 export const metadata: Metadata = {
   title: "CALDIM Software Division — Enterprise Engineering & AI Solutions",
@@ -21,7 +20,6 @@ export const metadata: Metadata = {
 export default function HomePage() {
   return (
     <main id="main-content" data-page="home" className="relative overflow-x-clip bg-[#FFFFFF]">
-        <EventAnnouncementDialog />
         {/* ── 01. Header / Hero (Soft Sky Blue: #EDF4FF with Cloud Transition) ── */}
         <HeroSection />
 
